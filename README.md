@@ -27,6 +27,7 @@ In the repository, open Settings, then Pages, choose "Deploy from a branch", and
 | `pages.js` | Fact panels, moon catalogue, Compare and Beyond pages |
 | `deep.js`, `deep3d.js` | Text and 3D scenes for black holes, supernovae, nebulae and galaxies |
 | `sky.js`, `sky.json`, `sky/` | Constellations: facts and 3D scenes, star positions and distances, figure drawings |
+| `earth.js`, `plates.json` | The Earth tab: text, tools and 3D scenes, and the plate boundary map |
 | `app.js` | Orbits, globes, routing and search |
 | `moons.json`, `stars.json` | Moon orbits and discoveries, background stars |
 | `tex/`, `sm/`, `img/`, `deep/` | Globe maps, small maps, thumbnails, deep-space photos |
@@ -42,5 +43,6 @@ Images and data come from many sources with different terms, including CC BY 3.0
 - Deep-space photos: collected by the Stellarium project; photographers and licences are in `deep.js`
 - Stars: Yale Bright Star Catalogue
 - Constellations: `sky.json` combines figure lines from Stellarium's "modern" sky culture and stars from the HYG database, both CC BY-SA 4.0, so the combined file is CC BY-SA 4.0 too. The drawings in `sky/` are by Johan Meuris for Stellarium, resized and turned to WebP, under the Free Art License 1.3
+- Plate boundaries: `plates.json` is made from Peter Bird's PB2002 model (2003), converted by [Hugo Ahlenius, Nordpil](https://github.com/fraxen/tectonicplates), under the Open Data Commons Attribution License
 
 NASA, ESA and the image authors do not endorse this site.

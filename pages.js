@@ -62,6 +62,7 @@ ${stat('Axis tilt', w.tilt == null ? null : auto(w.tilt) + '°')}
 ${stat('Density', w.den && w.den + ' g/cm³', 'water is 1')}
 ${stat('Escape speed', w.esc && nf(miles ? w.esc * .621371 : w.esc, 2) + (miles ? ' mi/s' : ' km/s'))}
 </dl>
+${id === 'earth' ? '<section><h2>Explore Earth</h2><p>Go inside the planet, watch its plates and winds, and see its whole story.</p><a class="btn" href="#earth-inside">Open the Earth tab</a></section>' : ''}
 ${factList(w.facts)}
 ${ms.length ? `<section><h2>${ms.length === 1 ? 'Its moon' : `Its ${ms.length} moons`}</h2><ul class="mg">${known.map(tile).join('')}</ul>${ms.length > known.length ? `<a class="btn" href="#moons-${id}">See all ${ms.length} moons</a>` : ''}</section>` : ''}
 ${airBar(w.air)}${you(id, w.g, w.year)}
