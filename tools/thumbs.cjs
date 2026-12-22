@@ -1,0 +1,6 @@
+const {chromium}=require('/opt/node22/lib/node_modules/playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const T={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png'};const P=+process.env.P;
+http.createServer((q,r)=>{const f='/home/user/site'+decodeURIComponent(q.url.split('?')[0]).replace(/\/$/,'/index.html');fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':T[path.extname(f)]||'text/plain'});r.end(b)})}).listen(P);
+(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+for(const s of process.argv.slice(2)){const [h,z,t]=s.split(':');const p=await b.newPage({viewport:{width:1100,height:800}});await p.goto(`http://localhost:${P}/#`+h);await p.waitForTimeout(3500);if(t)await p.evaluate(v=>__sse().set(v),+t);await p.addStyleTag({content:'#labels,#views,#tl,#cap,#load{display:none!important}'});await p.waitForTimeout(1800);
+const r=await p.evaluate(()=>{const r=document.querySelector('#stage').getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2-35]});await p.screenshot({path:`/tmp/th-${h}.png`,clip:{x:r[0]-z/2,y:r[1]-z/2,width:+z,height:+z}});await p.close()}await b.close();process.exit()})();

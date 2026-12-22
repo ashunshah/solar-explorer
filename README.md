@@ -1,2 +1,44 @@
 # solar-explorer
-Kids learning tool for solar system 
+
+Kids learning tool for solar system
+
+An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae and 3D galaxies.
+
+## Run it
+
+It is a static site with no build step. It has to be served over HTTP, because opening `index.html` straight from disk blocks the data files.
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000. A browser with WebGL 2 is needed for the 3D views.
+
+## Host it on GitHub Pages
+
+In the repository, open Settings, then Pages, choose "Deploy from a branch", and pick `main` and `/ (root)`. All paths are relative, so it works from a project address such as `https://<user>.github.io/solar-explorer/`.
+
+## Files
+
+| Path | What it holds |
+| --- | --- |
+| `index.html`, `style.css` | Page shell and styles |
+| `worlds.js` | Facts for the Sun, planets, dwarf planets and main moons |
+| `pages.js` | Fact panels, moon catalogue, Compare and Beyond pages |
+| `deep.js`, `deep3d.js` | Text and 3D scenes for black holes, supernovae and galaxies |
+| `app.js` | Orbits, globes, routing and search |
+| `moons.json`, `stars.json` | Moon orbits and discoveries, background stars |
+| `tex/`, `sm/`, `img/`, `deep/` | Globe maps, small maps, thumbnails, deep-space photos |
+| `vendor/` | three.js 0.186.1 (MIT) |
+| `tools/` | The one-off scripts that made the images and data. They use fixed paths and source files that are not included, so they need editing before they will run. |
+
+## Credits and licences
+
+Images and data come from many sources with different terms, including CC BY 3.0, CC BY 4.0 and CC BY-SA 3.0. Each object's page in the site names its image source, and the Beyond and Deep space pages list the rest. Keep those credits if you share or reuse the site.
+
+- Moon data: NASA/JPL Solar System Dynamics, through Wakusei Planets (MIT)
+- Globe maps: NASA, JPL, USGS, Solar System Scope (CC BY 4.0), NestaEric (CC BY 4.0), Askaniy Anpilogov (CC BY 3.0), ItzImcool (CC BY 4.0)
+- Deep-space photos: collected by the Stellarium project; photographers and licences are in `deep.js`
+- Stars: Yale Bright Star Catalogue
+
+NASA, ESA and the image authors do not endorse this site.

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solar system explorer</title>
+<meta name="claude:search" content="An interactive 3D atlas of the solar system and deep space. Fly between the Sun, planets and all 461 recognized moons on detailed globes, fall towards black holes that bend starlight, play a supernova step by step, and fly around 3D galaxies such as the Milky Way and Andromeda. Has facts, a moon catalogue, a size comparison and telescope photos. Black space with a bold colour panel for each object; like a planetarium.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/controls/OrbitControls.js":"./vendor/OrbitControls.js"}}</script>
+</head>
+<body>
+<header id="top">
+  <a href="#orbits" class="brand">Solar system explorer</a>
+  <nav aria-label="Main"><a href="#orbits">Orbits</a><a href="#moons">Moons</a><a href="#compare">Compare</a><a href="#beyond">Beyond</a><a href="#deep">Deep space</a></nav>
+  <div class="tools">
+    <div class="find"><input id="find" type="search" placeholder="Search" aria-label="Find a world, black hole, supernova or galaxy" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" role="listbox" hidden></ul></div>
+    <button id="unit" type="button" aria-label="Switch between kilometres and miles">km</button>
+  </div>
+</header>
+<main>
+  <section id="stage" aria-label="3D view">
+    <canvas id="gl" tabindex="0" aria-label="3D view. Drag to turn, scroll or pinch to zoom."></canvas>
+    <div id="labels"></div>
+    <div id="intro"><h1>One star, eight planets, 461 moons</h1><p>Every world starts where it really is today. Pick one to visit it.</p></div>
+    <p id="load" role="status"></p>
+    <div id="views" role="group" aria-label="Zoom level"></div>
+    <p id="cap" aria-live="polite" hidden></p>
+    <div id="tl" hidden><button id="tplay" type="button" aria-label="Play"></button><input id="tpos" type="range" min="0" max="1000" aria-label="Position in the story"></div>
+    <div id="time"><button id="play" type="button" aria-label="Pause time"></button><input id="speed" type="range" min="0" max="100" aria-label="Speed of time"><output id="date"></output><button id="today" type="button">Today</button></div>
+  </section>
+  <article id="panel" tabindex="-1" hidden></article>
+  <section id="page" tabindex="-1" hidden></section>
+</main>
+<nav id="dock" aria-label="Worlds"></nav>
+<noscript>This site needs JavaScript to show the 3D solar system.</noscript>
+<script src="worlds.js"></script>
+<script src="pages.js"></script>
+<script src="deep.js"></script>
+<script src="deep3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
