@@ -1,6 +1,6 @@
-// Deep space, text side: black holes, supernovae and galaxies. The 3D side is in deep3d.js.
+// Deep space, text side: black holes, supernovae, nebulae and galaxies. The 3D side is in deep3d.js.
 // In prose, [[1234]] is kilometres and [[430C]] a temperature, as in worlds.js. ph = photo in deep/, by = its credit.
-const GROUPS_D = { hole: ['Black holes', 'black-holes'], nova: ['Supernovae', 'supernovae'], gal: ['Galaxies', 'galaxies'] };
+const GROUPS_D = { hole: ['Black holes', 'black-holes'], nova: ['Supernovae', 'supernovae'], neb: ['Nebulae', 'nebulae'], gal: ['Galaxies', 'galaxies'] };
 const ADAM = 'Adam Block/Mount Lemmon SkyCenter/University of Arizona, CC BY-SA 3.0', SIMH = 'A live simulation. It bends each ray of light the way gravity does around a black hole that is not spinning. The colours are chosen for clarity.';
 const DEEP = {
 'black-hole': { g: 'hole', kind: 'How it works', n: 'Black hole', c: '#ff9d3c', line: 'So much matter in so little space that not even light can leave.',
@@ -98,6 +98,83 @@ betelgeuse: { g: 'nova', kind: 'Could be next', n: 'Betelgeuse', c: '#ff5a36', l
   facts: [['It is a ripple', 'The long bright streak is a sheet of gas seen from the side, squeezed and heated as the blast hits it.'],
     ['Part of something much larger', 'The whole Vela remnant covers a patch of sky many times wider than the Moon.']],
   ph: 'pencil', by: 'ESO, CC BY 4.0', see: 'A photograph from the European Southern Observatory’s La Silla site in Chile.' },
+nebula: { g: 'neb', kind: 'How it works', n: 'Nebula', c: '#ff8fb0', line: 'A cloud between the stars, where new suns are born. Press play.',
+  stats: [['What it’s made of', 'Mostly hydrogen', 'with helium and a pinch of dust'], ['How cold', '[[-263C]]', 'inside a typical dark cloud'], ['How big', 'Often 100 light-years', 'for the largest clouds'], ['To make a Sun', 'About 50 million years', 'from cloud to steady star']],
+  facts: [['Emptier than empty', 'Most nebulae are thinner than the best vacuum made on Earth. A piece of one as big as our whole planet would weigh only a few kilograms.'],
+    ['Why they glow pink', 'Ultraviolet light from hot young stars energises the hydrogen around them, and hydrogen shines red-pink. A neon sign works in a similar way.'],
+    ['Lighting the fire', 'A baby star becomes a real one when its core reaches about [[10000000C]] and hydrogen starts to fuse.'],
+    ['Planets come free', 'The leftover disc around a new star can clump into planets. Ours did, about 4.6 billion years ago.'],
+    ['Stars end in them too', 'A star like the Sun finishes by puffing its outer layers into a glowing shell, like the <a>Ring Nebula</a>.', 'ring-nebula'],
+    ['Up close there is nothing to see', 'Fly inside one and the glow would be too thin and faint for your eyes. Cameras collect its light for minutes or hours.']],
+  see: 'A simulation, not to scale. The disc is drawn far too large for its cloud, and the whole story takes millions of years.' },
+'orion-nebula': { g: 'neb', kind: 'Star nursery', n: 'Orion Nebula', short: 'Orion', alt: 'Messier 42 M42', c: '#ffb59c', line: 'The brightest nursery of stars in the sky, and you can find it yourself.',
+  stats: [['Distance', '1,270 light-years', 'in Orion'], ['Width', 'About 25 light-years'], ['Young stars', 'About 2,800', 'in the wider cluster'], ['Also called', 'Messier 42']],
+  facts: [['Find it tonight', 'Look for Orion’s belt of three stars. The fuzzy “star” in the sword hanging below it is this nebula, visible even without a telescope.'],
+    ['Four stars light it up', 'Most of the glow comes from a tight group called the Trapezium. Its brightest star may be only about 10,000 years old.'],
+    ['Planets in the making', 'Hubble has found more than 150 young stars here wrapped in discs of dust, the stuff that planets are made from.']],
+  ph: 'orion-nebula', gas: .75, marks: [['Trapezium', .455, .47], ['Running Man Nebula', .42, .1]], by: 'HG731GZ, cropped, CC BY 3.0' },
+'eagle-nebula': { g: 'neb', kind: 'Star nursery', n: 'Eagle Nebula', short: 'Eagle', alt: 'Pillars of Creation Messier 16 M16', c: '#f0a868', line: 'Home of the Pillars of Creation, towers of dust with stars forming inside.',
+  stats: [['Distance', 'About 5,700 light-years', 'estimates reach 7,000'], ['Tallest pillar', 'About 4 light-years'], ['Stars in its cluster', 'About 8,100'], ['Cluster’s age', '1 to 2 million years']],
+  facts: [['Taller than the gap to our nearest star', 'Light needs about four years to climb the tallest pillar. That is close to the time it takes to reach us from Proxima Centauri.'],
+    ['Carved by starlight', 'Fierce light from young stars above is boiling the pillars away. The densest knots resist longest and shade the dust below them.'],
+    ['Fingertips bigger than the solar system', 'The small bumps on top are each wider than all our planets’ orbits. Some hide newborn stars.'],
+    ['A famous picture, twice', 'Hubble made the pillars famous in 1995. Webb looked again in 2022, and its infrared view showed hundreds of stars through the dust.']],
+  ph: 'eagle-nebula', by: 'Sun Gang, cropped, CC BY-SA 3.0', see: 'A 3D model of the three pillars, shaped after telescope images. The photo shows the whole nebula, with the pillars tiny in the middle.' },
+'carina-nebula': { g: 'neb', kind: 'Star nursery', n: 'Carina Nebula', short: 'Carina', alt: 'Eta Carinae Cosmic Cliffs', c: '#ff7d9c', line: 'A giant of the southern sky, with a star inside that could explode.',
+  stats: [['Distance', 'About 8,500 light-years', 'in Carina'], ['Width', 'About 460 light-years'], ['Heaviest star', 'Eta Carinae', '100 to 150 Suns'], ['Best seen from', 'The southern half', 'of the world']],
+  facts: [['A star that nearly blew up', 'In the 1840s Eta Carinae flared until it was the second-brightest star in the sky, then faded behind its own dust. One day it should end as a <a>supernova</a>.', 'supernova'],
+    ['The Cosmic Cliffs', 'One of Webb’s first pictures, in 2022, shows an edge of this region. Its tallest “peaks” are about 7 light-years high.'],
+    ['Bigger than Orion, less famous', 'It is larger and brighter than the Orion Nebula, but most people live too far north to see it.']],
+  ph: 'carina-nebula', gas: .85, by: 'Harel Boren, cropped, CC BY-SA 4.0' },
+'trifid-nebula': { g: 'neb', kind: 'Three nebulae in one', n: 'Trifid Nebula', short: 'Trifid', alt: 'Messier 20 M20', c: '#b08cff', line: 'Pink that glows, blue that reflects and black that blocks, side by side.',
+  stats: [['Distance', '4,100 light-years', 'in Sagittarius'], ['Width', 'About 42 light-years'], ['Young stars', 'About 3,100'], ['Also called', 'Messier 20']],
+  facts: [['Pink means glowing', 'Hydrogen here is lit from inside by a star more than 20 times as heavy as the Sun.'],
+    ['Blue means reflecting', 'The blue part makes no light of its own. Its dust scatters starlight, and blue scatters best, just as it does in our own sky.'],
+    ['Black means in the way', 'The dark lanes are thick dust in front of the glow. They split it into three, and “trifid” means three-lobed.']],
+  ph: 'trifid-nebula', gas: .7, marks: [['Glows', .44, .68], ['Reflects', .44, .22], ['Blocks', .53, .53]], by: 'Hewholooks, cropped, CC BY-SA 3.0' },
+'rosette-nebula': { g: 'neb', kind: 'Star nursery', n: 'Rosette Nebula', short: 'Rosette', c: '#ff6f9f', line: 'A rose 130 light-years wide, with a hole blown through its heart.',
+  stats: [['Distance', 'About 5,000 light-years', 'in Monoceros'], ['Width', '130 light-years'], ['Mass', 'About 10,000 Suns'], ['Its stars formed', '2 million years ago']],
+  facts: [['Its own stars made the hole', 'Winds from the heaviest stars in the middle cluster have swept the centre clean.'],
+    ['It won’t last', 'In roughly 10 million years those stars will have scattered the whole cloud.'],
+    ['Wider than the Moon', 'It covers more than twice the width of the full Moon in the sky, but it is too faint to see without help.']],
+  ph: 'rosette-nebula', gas: .9, by: 'Keesscherer, CC BY-SA 4.0' },
+'horsehead-nebula': { g: 'neb', kind: 'Dark nebula', n: 'Horsehead Nebula', short: 'Horsehead', alt: 'Barnard 33', c: '#e0525c', line: 'A cloud so thick with dust that you see it only as a shadow.',
+  stats: [['Distance', 'About 1,375 light-years', 'in Orion'], ['Height', 'About 3 light-years'], ['Found', '1888', 'by Williamina Fleming'], ['Time left', 'About 5 million years']],
+  facts: [['A shadow, not a hole', 'The dust blocks the red glow of the gas behind it. Infrared telescopes such as Webb can see into it.'],
+    ['Spotted on a glass plate', 'Williamina Fleming noticed it on a photograph at Harvard College Observatory. She began there as a housekeeper and became one of its leading astronomers.'],
+    ['Slowly wearing away', 'The gas around it has already blown off. This denser lump holds on, but it is eroding too.']],
+  ph: 'horsehead-nebula', gas: .7, marks: [['Horsehead', .555, .47]], by: 'Manuel Peitsch, post-processing by Sun Shuwei, cropped, CC BY 4.0' },
+pleiades: { g: 'neb', kind: 'Reflection nebula', n: 'Pleiades', alt: 'Seven Sisters Messier 45 M45 Subaru Matariki', c: '#9cc7ff', line: 'The Seven Sisters, wrapped in blue dust they happen to be passing through.',
+  stats: [['Distance', '444 light-years', 'in Taurus'], ['Stars', 'Over 1,000'], ['Age', 'About 125 million years', 'estimates vary'], ['Also called', 'Messier 45']],
+  facts: [['A chance meeting', 'This dust is not left over from the stars’ birth. The cluster is just drifting through a dusty patch of space and lighting it up.'],
+    ['How many can you count?', 'Most people see about six stars without help. Binoculars show dozens.'],
+    ['Known everywhere', 'It is Matariki to the Māori, whose new year it marks, and Subaru in Japan. The car maker’s badge shows its stars.'],
+    ['Younger than the dinosaurs', 'When dinosaurs first walked the Earth, these stars had not been born.']],
+  ph: 'pleiades', gas: .55, marks: [['Alcyone', .39, .585], ['Merope', .612, .575], ['Electra', .75, .325], ['Maia', .507, .26], ['Atlas', .172, .787]], by: 'HG731GZ, cropped, CC BY 3.0' },
+'ring-nebula': { g: 'neb', kind: 'Planetary nebula', n: 'Ring Nebula', short: 'Ring', alt: 'Messier 57 M57', c: '#7fe0c8', line: 'The last breath of a star that was once much like the Sun.',
+  stats: [['Distance', 'About 2,570 light-years', 'in Lyra'], ['Width', 'About 1 light-year'], ['Star in the middle', '[[125000C]]', 'at its surface'], ['Growing at', '[[20]] to [[30]] a second']],
+  facts: [['Nothing to do with planets', 'Through early telescopes these round clouds looked like planets, so they were named planetary nebulae. The name stuck.'],
+    ['Not really a ring', 'It is a barrel of gas and we happen to look almost straight down it. Try the side view.'],
+    ['Colours are clues', 'Blue-green light comes from oxygen, and the red rim from hydrogen and nitrogen.'],
+    ['Our Sun’s future', 'In about 5 billion years the Sun should swell up, shed its outer layers and leave a hot core, just like this.']],
+  see: 'A 3D model based on the shape and colours that telescopes have measured.' },
+'helix-nebula': { g: 'neb', kind: 'Planetary nebula', n: 'Helix Nebula', short: 'Helix', alt: 'Eye of God', c: '#ff9a86', line: 'A giant eye in the sky, and one of the closest dying stars.',
+  stats: [['Distance', '655 light-years', 'in Aquarius'], ['Main rings', '2.5 light-years wide'], ['Age', 'About 10,600 years'], ['Star in the middle', '[[120000C]]', 'at its surface']],
+  facts: [['Forty thousand tadpoles', 'Around 40,000 knots of gas sit inside the ring, each with a tail pointing away from the star. Many are as wide as our solar system.'],
+    ['Two rings, not one', 'Two tilted rings overlap, which makes it look like a coil. That is where the name helix comes from.'],
+    ['Almost the size of the Moon', 'It looks nearly as wide as the full Moon in the sky, but its light is spread so thin that you need binoculars and a dark place.']],
+  ph: 'helix-nebula', by: 'Dylan O’Donnell, public domain', see: 'A 3D model based on telescope studies of its shape. The knots are drawn larger than they are.' },
+'cats-eye-nebula': { g: 'neb', kind: 'Planetary nebula', n: 'Cat’s Eye', alt: 'Cats Eye Nebula NGC 6543', c: '#5fe6cf', line: 'Shell inside shell, puffed out by a dying star like smoke rings.',
+  stats: [['Distance', '3,000 to 5,000 light-years', 'in Draco'], ['Rings around it', 'At least 11'], ['One ring every', '1,500 years', 'or so'], ['Age of the bright part', 'About 1,000 years']],
+  facts: [['A star with hiccups', 'Before the bright eye formed, the star threw off its skin again and again. Each puff became a round bubble, and we see them as rings.'],
+    ['It solved a mystery', 'In 1864 William Huggins split its light into colours and found a few bright lines. It proved that some nebulae are glowing gas, not crowds of distant stars.']],
+  ph: 'cats-eye-nebula', by: ADAM, see: 'A 3D model based on telescope images, with the faint outer rings made brighter. The photo shows its huge, faint halo.' },
+'butterfly-nebula': { g: 'neb', kind: 'Planetary nebula', n: 'Butterfly Nebula', short: 'Butterfly', alt: 'Bug Nebula NGC 6302', c: '#f58fb8', line: 'Two wings of hot gas from one of the hottest stars known.',
+  stats: [['Distance', 'About 3,400 light-years', 'in Scorpius'], ['Width', 'Over 3 light-years'], ['Star in the middle', 'Over [[200000C]]'], ['Fastest gas', 'Over [[600]] a second']],
+  facts: [['Why it has wings', 'A thick ring of dust circles the star’s waist. Gas can’t push through it, so it bursts out on both sides.'],
+    ['The star is hidden', 'That same dust hides the star, which is about 35 times hotter than the surface of the Sun.'],
+    ['Made in a hurry', 'Gas in one of the wings was thrown out in a single outburst about 1,900 years ago.']],
+  ph: 'butterfly-nebula', by: ADAM.replace(',', ', cropped,'), see: 'A 3D model based on telescope images.' },
 'milky-way': { g: 'gal', kind: 'Our galaxy', n: 'Milky Way', c: '#a9c7ff', line: 'A barred spiral of at least 100 billion stars, and we live in it.',
   stats: [['Width', '87,400 light-years', 'the bright part'], ['Stars', '100 to 400 billion'], ['We are', '27,000 light-years', 'from the centre'], ['One lap for the Sun', '240 million years'], ['Type', 'Barred spiral'], ['In the middle', 'Sagittarius A*', '4.3 million Suns']],
   facts: [['One lap ago there were early dinosaurs', 'The Sun carries us around the galaxy at about [[220]] a second. Even so, a single lap takes some 240 million years.'],
@@ -161,7 +238,7 @@ const linked = f => { const t = prose(f[1]); return f[2] ? t.replace(/&#60;a&#62
 
 function deepPanel(id) {
   const d = DEEP[id], [a, b] = step(id, DORDER);
-  const see = d.disc ? 'The 3D view is built from the photograph itself: its pixels are laid flat and given depth, so thickness is a guess.' : d.see;
+  const see = d.disc ? 'The 3D view is built from the photograph itself: its pixels are laid flat and given depth, so thickness is a guess.' : d.gas ? 'The 3D view is built from the photograph itself. Its gas and stars are moved nearer or further away, so the depth is a guess.' : d.see;
   return `<div class="crumb">${a ? `<a href="#${a}">← ${esc(DEEP[a].n)}</a>` : '<a href="#deep">← Deep space</a>'}${b ? `<a href="#${b}">${esc(DEEP[b].n)} →</a>` : '<a href="#deep">Deep space →</a>'}</div>
 <header><p class="kind">${esc(d.kind)}</p><h1${d.n.length > 7 ? ' class="long"' : ''}>${esc(d.n)}</h1><p>${esc(d.line)}</p></header>
 <dl class="stats">${d.stats.map(([k, v, s]) => stat(esc(k), prose(v).replace(/light-years( long)?/, '<span class="nb">$&</span>'), s && prose(s))).join('')}</dl>
@@ -183,11 +260,18 @@ function wireDeep() {
 
 PG.deep = sub => {
   const tiles = g => `<ul class="dg">${inGroup(g).map(i => `<li><a href="#${i}" style="--w:${DEEP[i].c}"><img src="${dpic(i)}" alt="" loading="lazy" width="160" height="160"><b>${esc(DEEP[i].n)}</b><span>${esc(DEEP[i].kind)}</span></a></li>`).join('')}</ul>`;
-  const far = [['Gaia BH27', 421, 'gaia-bh27', 'around the year 1600'], ['Crab Nebula', 6500, 'crab-nebula', 'before writing was invented'], ['Centre of the Milky Way', 27000, 'sagittarius-a', 'in the last ice age'], ['Large Magellanic Cloud', 163000, 'large-magellanic-cloud', 'when our species was young'], ['Andromeda', 2.5e6, 'andromeda', 'when the first stone tools were made'], ['Messier 87', 5.35e7, 'messier-87', 'after the dinosaurs died out'], ['Cartwheel', 5e8, 'cartwheel', 'when animal life was new in the sea'], ['TON 618', 1.08e10, 'ton-618', 'long before the Sun existed'], ['MoM-z14, the most distant galaxy confirmed', 1.353e10, 'spanish-dancer', '280 million years after the Big Bang']];
-  $('#page').innerHTML = `<div class="band"><h1>Deep space</h1><p class="lead">Leave the solar system behind. Fall towards a black hole, blow up a star and fly around other galaxies.</p>
+  const far = [['Gaia BH27', 421, 'gaia-bh27', 'around the year 1600'], ['Orion Nebula', 1270, 'orion-nebula', 'in the time of Charlemagne'], ['Crab Nebula', 6500, 'crab-nebula', 'before writing was invented'], ['Centre of the Milky Way', 27000, 'sagittarius-a', 'in the last ice age'], ['Large Magellanic Cloud', 163000, 'large-magellanic-cloud', 'when our species was young'], ['Andromeda', 2.5e6, 'andromeda', 'when the first stone tools were made'], ['Messier 87', 5.35e7, 'messier-87', 'after the dinosaurs died out'], ['Cartwheel', 5e8, 'cartwheel', 'when animal life was new in the sea'], ['TON 618', 1.08e10, 'ton-618', 'long before the Sun existed'], ['MoM-z14, the most distant galaxy confirmed', 1.353e10, 'spanish-dancer', '280 million years after the Big Bang']];
+  $('#page').innerHTML = `<div class="band"><h1>Deep space</h1><p class="lead">Leave the solar system behind. Fall towards a black hole, blow up a star, watch new ones being born and fly around other galaxies.</p>
 <div class="bar">${Object.values(GROUPS_D).map(([n, h]) => `<a class="chip" href="#deep-${h}">${n}</a>`).join('')}</div></div>
 <div class="band hue" id="s-black-holes" style="--c:#ff9d3c"><h2>Black holes</h2><p class="lead">Places where gravity wins completely. Some are the crushed cores of dead stars. The biggest sit in the middle of galaxies.</p>${tiles('hole')}</div>
 <div class="band hue" id="s-supernovae" style="--c:#ff6a4d"><h2>Supernovae</h2><p class="lead">Exploding stars. For a few weeks, one of them can shine as brightly as a whole galaxy.</p>${tiles('nova')}</div>
+<div class="band hue" id="s-nebulae" style="--c:#ff8fb0"><h2>Nebulae</h2><p class="lead">Clouds of gas and dust between the stars. In some, stars are being born. Others are what a dying star leaves behind.</p>${tiles('neb')}</div>
+<div class="band"><h2>Five kinds of nebula</h2><div class="two">
+<div><h3>Emission</h3><p>Gas that glows by itself, usually pink, because hot stars energise it. The <a href="#orion-nebula">Orion Nebula</a> is the brightest.</p></div>
+<div><h3>Reflection</h3><p>Dust that shines by borrowed starlight, usually blue. See it around the <a href="#pleiades">Pleiades</a>.</p></div>
+<div><h3>Dark</h3><p>Dust so thick that it blocks whatever is behind it, like the <a href="#horsehead-nebula">Horsehead</a>.</p></div>
+<div><h3>Planetary</h3><p>A shell puffed off by a dying star like the Sun, such as the <a href="#ring-nebula">Ring</a>. It has nothing to do with planets.</p></div>
+<div><h3>Supernova remnant</h3><p>The wreckage of a star that exploded, such as the <a href="#crab-nebula">Crab</a> and the <a href="#veil-nebula">Veil</a>.</p></div></div></div>
 <div class="band hue" id="s-galaxies" style="--c:#a9c7ff"><h2>Galaxies</h2><p class="lead">Islands of stars, gas and dust held together by gravity. Estimates of how many we could see range from 100 billion to 2 trillion.</p>${tiles('gal')}</div>
 <div class="band"><h2>Four shapes of galaxy</h2><div class="two">
 <div><h3>Spiral</h3><p>A flat spinning disc with arms where new stars are born. <a href="#andromeda">Andromeda</a> is one. Many have a bright bar through the middle, like our <a href="#milky-way">Milky Way</a>.</p></div>
@@ -199,8 +283,9 @@ PG.deep = sub => {
 <div class="band"><h2>Where this comes from</h2><ul class="cred">
 <li><b>Black holes:</b> <a href="https://arxiv.org/abs/2612.05617">Gaia BH27 paper</a>, <a href="https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date/dormant-black-holes-found-thanks-to-gaias-fourth-data-release">Gaia’s 2026 data release</a>, and Wikipedia’s articles on <a href="https://en.wikipedia.org/wiki/Sagittarius_A*">Sagittarius A*</a>, <a href="https://en.wikipedia.org/wiki/Messier_87">Messier 87</a>, <a href="https://en.wikipedia.org/wiki/Cygnus_X-1">Cygnus X-1</a>, <a href="https://en.wikipedia.org/wiki/TON_618">TON 618</a> and <a href="https://en.wikipedia.org/wiki/GW231123">GW231123</a>.</li>
 <li><b>Supernovae:</b> Wikipedia’s articles on <a href="https://en.wikipedia.org/wiki/Type_II_supernova">Type II</a> and <a href="https://en.wikipedia.org/wiki/Type_Ia_supernova">Type Ia</a> supernovae, <a href="https://en.wikipedia.org/wiki/SN_1987A">SN 1987A</a>, <a href="https://en.wikipedia.org/wiki/Betelgeuse">Betelgeuse</a>, the <a href="https://en.wikipedia.org/wiki/Crab_Nebula">Crab</a> and <a href="https://en.wikipedia.org/wiki/Veil_Nebula">Veil</a> nebulae and <a href="https://en.wikipedia.org/wiki/RCW_86">RCW 86</a>.</li>
+<li><b>Nebulae:</b> <a href="https://www.esa.int/ESA_Multimedia/Images/2024/04/Webb_captures_iconic_Horsehead_Nebula_in_unprecedented_detail">ESA on the Horsehead</a>, <a href="https://noirlab.edu/public/news/noirlab2424">NOIRLab on the Rosette</a>, <a href="https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/">NASA on the Cosmic Cliffs</a> and <a href="https://science.nasa.gov/asset/hubble/the-cats-eye-nebula-dying-star-creates-fantasy-like-sculpture-of-gas-and-dust">the Cat’s Eye</a>, <a href="https://lco.global/spacebook/protostar/">Las Cumbres Observatory on baby stars</a>, and Wikipedia’s articles on <a href="https://en.wikipedia.org/wiki/Nebula">nebulae</a>, <a href="https://en.wikipedia.org/wiki/Planetary_nebula">planetary nebulae</a>, the <a href="https://en.wikipedia.org/wiki/Pillars_of_Creation">Pillars of Creation</a> and each nebula.</li>
 <li><b>Galaxies:</b> <a href="https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/">NASA on the Andromeda collision odds</a>, <a href="https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_gazes_further_back_in_time">ESA on MoM-z14</a>, <a href="https://www.livescience.com/space/how-many-galaxies-are-in-the-universe">Live Science on how many galaxies there are</a>, and each galaxy’s Wikipedia article.</li>
-<li><b>Photographs:</b> collected by the <a href="https://github.com/Stellarium/stellarium">Stellarium</a> project. Each page names the photographer and licence. They were converted and, for the 3D views, flattened and cleaned of foreground stars.</li>
+<li><b>Photographs:</b> collected by the <a href="https://github.com/Stellarium/stellarium">Stellarium</a> project. Each page names the photographer and licence. They were converted and, for the 3D views, cleaned of stars, then flattened or given depth.</li>
 <li><b>Everything else in 3D</b> is a simulation or a model made for this site, not a picture.</li></ul></div>`;
   const s = sub && $('#s-' + sub); if (s) s.scrollIntoView();
 };

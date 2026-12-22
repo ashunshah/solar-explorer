@@ -106,3 +106,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) auto;position:relative;ove
 @media(max-width:400px){#top nav a{padding:8px 3px;font-size:15px}.split .deep #views{left:12px;flex-wrap:wrap}.split .told #views{flex-wrap:nowrap}}
 .deep #labels a:not(.key):not(.tip){background:#060608b0;border-radius:4px;padding:5px 7px}
 .nb{white-space:nowrap}#dock.far a{flex-basis:80px}
+
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:4px 14px}.cl a{display:flex;gap:10px;align-items:center;min-height:52px;text-decoration:none;font-size:15px;line-height:1.2}.cl img{border-radius:50%;flex:none;object-fit:cover;background:#101018}.cl b{display:block}.cl a:hover b{text-decoration:underline}
+.bday{display:flex;gap:16px;flex-wrap:wrap}.bday select{font:inherit;min-height:44px;padding:4px 8px;margin-left:6px;border:2px solid var(--k);border-radius:8px;background:transparent;color:inherit}.bday option{color:#000;background:#fff}.bday+p{margin-top:12px}.bday+p a{color:inherit}
+#dock.wide a{flex-basis:auto;padding-inline:12px}
+@media(max-width:820px){#top nav{overflow-x:auto;scrollbar-width:none;justify-content:flex-start;gap:2px}#top nav a,#top nav a[aria-current]{padding:8px 9px;font-size:16px;flex:none}.split .deep #views{left:0;right:0;padding-inline:12px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.split .deep #views button{flex:none}}
