@@ -2,7 +2,7 @@
 
 Kids learning tool for solar system
 
-An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, tells the story of three space missions, works out your age, weight and jump on other planets, lets you build a planet and see if anything could live there, has a calm bedtime trip, and shows which planets and constellations are up tonight. It can be installed on a phone and used without internet.
+An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, tells the story of three space missions, shows the International Space Station in 3D, works out your age, weight and jump on other planets, lets you build a planet and see if anything could live there, has a calm bedtime trip, and shows which planets and constellations are up tonight. It can be installed on a phone and used without internet.
 
 ## Run it
 
@@ -31,8 +31,9 @@ In the repository, open Settings, then Pages, choose "Deploy from a branch", and
 | `sky.js`, `sky.json`, `sky/` | Constellations: facts and 3D scenes, star positions and distances, figure drawings |
 | `earth.js`, `plates.json` | The Earth tab: text, tools and 3D scenes, and the plate boundary map |
 | `voice.js`, `say.js`, `say.mp3` | Speaker buttons: how each name sounds, and all the recordings in one file. To change one, edit `tools/names.txt` and run `tools/build_say.py` |
-| `read.js`, `read-0.mp3` to `read-12.mp3`, `talk.mp3` | "Read to me": the short texts for children, when each sentence starts, and the recordings. To change one, edit `tools/read.txt` and run `tools/build_read.py` |
-| `missions.js` | Space missions: Apollo 11, Voyager 2 and Perseverance, told step by step in 3D |
+| `read.js`, `read-0.mp3` to `read-13.mp3`, `talk.mp3` | "Read to me": the short texts for children, when each sentence starts, and the recordings. To change one, edit `tools/read.txt` and run `tools/build_read.py` |
+| `missions.js` | The International Space Station, Apollo 11, Voyager 2 and Perseverance, told step by step in 3D |
+| `tex/iss.bin`, `tex/iss.webp` | The station: one packed mesh with the part and the arrival year of every corner, and its picture. Made from NASA's model by `tools/build_iss.mjs`, read by `packed` in `missions.js` |
 | `take.js` | Your age on other planets, the backup code for the passport, and the page about installing the site |
 | `lab.js` | Weight and jump, Build a planet (up to 12 are kept in the browser; `paint` holds the colours a child picks; temperature and air rules are in `judge`), and Bedtime mode |
 | `read-bed.mp3` | The bedtime story with its music, made by `tools/build_read.py` from `tools/bed.txt` |
@@ -52,6 +53,7 @@ Images and data come from many sources with different terms, including CC BY 3.0
 
 - Moon data: NASA/JPL Solar System Dynamics, through Wakusei Planets (MIT)
 - Globe maps: NASA, JPL, USGS, Solar System Scope (CC BY 4.0), NestaEric (CC BY 4.0), Askaniy Anpilogov (CC BY 3.0), ItzImcool (CC BY 4.0)
+- International Space Station model: [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources) (the IGOAL model), simplified
 - Deep-space photos: collected by the Stellarium project; photographers and licences are in `deep.js`
 - Stars: Yale Bright Star Catalogue
 - Constellations: `sky.json` combines figure lines from Stellarium's "modern" sky culture and stars from the HYG database, both CC BY-SA 4.0, so the combined file is CC BY-SA 4.0 too. The drawings in `sky/` are by Johan Meuris for Stellarium, resized and turned to WebP, under the Free Art License 1.3

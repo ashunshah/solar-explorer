@@ -11,6 +11,7 @@ const dist = km => big(miles ? km * .621371 : km) + (miles ? ' mi' : ' km');
 const temp = c => nf(miles ? c * 1.8 + 32 : c).replace('-', '−') + (miles ? '°F' : '°C');
 const prose = s => esc(s).replace(/\[\[(-?[\d.]+)(C|kmh)?\]\]/g, (_, v, t) => { v = +v; const k = miles ? v * .621371 : v;
   if (t === 'C') return Math.abs(v) >= 1e6 ? big(sig(miles ? v * 1.8 : v, 2)) + (miles ? '°F' : '°C') : temp(v);
+  if (!t && v > 0 && v < 1) return miles ? nf(sig(v * 3280.84, 3), 0) + ' feet' : nf(v * 1000, 0) + ' metres';
   const r = miles ? sig(k, 2) : k; return (r >= 1e6 ? big(r) : nf(r, r < 10 ? 1 : 0)) + (t ? (miles ? ' mph' : ' km/h') : (miles ? ' miles' : ' km')); });
 const span = d => { d = Math.abs(d); return d < 3 ? nf(d * 24, 1) + ' hours' : d < 1000 ? nf(d, d < 100 ? 1 : 0) + ' days' : nf(d / 365.25, d < 36525 ? 1 : 0) + ' years' };
 
@@ -164,6 +165,7 @@ PG.beyond = () => {
 <li><b>Planets:</b> <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">NASA NSSDC planetary fact sheets</a>. Positions use JPL’s approximate orbital elements, good to a small fraction of a degree. Small moons can be several degrees off.</li>
 <li><b>Moon counts:</b> <a href="https://science.nasa.gov/solar-system/moons/facts/">NASA Science, Moons: Facts</a>.</li>
 <li><b>Recent news:</b> <a href="https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury">BepiColombo at Mercury</a>, <a href="https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight">Artemis II</a>, <a href="https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/">Voyager 1</a>.</li>
+<li><b>Space Station:</b> NASA’s model from its <a href="https://github.com/nasa/NASA-3D-Resources">3D Resources</a>, made smaller for this site.</li>
 <li><b>Globes:</b> each world’s page names its image source. Maps come from NASA, JPL and USGS missions, <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> (CC BY 4.0), NestaEric (CC BY 4.0), and the <a href="https://github.com/CelestiaProject/CelestiaContent">Celestia</a> project’s contributors Askaniy Anpilogov (CC BY 3.0) and ItzImcool (CC BY 4.0). Some were resized, brightened or tinted.</li>
 <li><b>Not photographs:</b> Haumea, Makemake, Eris, Dysnomia and every moon without a map are illustrations. Parts of Pluto, Triton and the moons of Uranus that no spacecraft has seen are filled in.</li>
 <li><b>Sky:</b> 3,249 real stars from the Yale Bright Star Catalogue. 3D drawing by <a href="https://threejs.org">three.js</a> (MIT).</li>

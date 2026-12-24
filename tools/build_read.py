@@ -12,7 +12,7 @@ import build_say
 from build_say import LEAD, start, voice
 
 RATE, GAP, PER_PACK = 24000, .32, 16
-EXTRA = {'cosy': 'kˈOzi', 'grey': 'ɡɹˈA', 'Neil': 'nˈil', 'Michael': 'mˈIkəl', 'Perseverance': 'pˌɜɹsəvˈɪɹəns', 'Ingenuity': 'ˌɪnʤənˈuəti', 'Voyager': 'vˈYəʤəɹ', 'brightest': 'bɹˈItəst', 'colour': 'kˈʌləɹ', 'colours': 'kˈʌləɹz', 'colourful': 'kˈʌləɹfəl', 'Hubble': 'hˈʌbəl', 'Burney': 'bˈɜɹni'}
+EXTRA = {'Cupola': 'kjˈupələ', 'cosy': 'kˈOzi', 'grey': 'ɡɹˈA', 'Neil': 'nˈil', 'Michael': 'mˈIkəl', 'Perseverance': 'pˌɜɹsəvˈɪɹəns', 'Ingenuity': 'ˌɪnʤənˈuəti', 'Voyager': 'vˈYəʤəɹ', 'brightest': 'bɹˈItəst', 'colour': 'kˈʌləɹ', 'colours': 'kˈʌləɹz', 'colourful': 'kˈʌləɹfəl', 'Hubble': 'hˈʌbəl', 'Burney': 'bˈɜɹni'}
 
 
 def table(path): return [l.split('|') for l in path.read_text().splitlines() if l and l[0] != '#']

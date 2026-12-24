@@ -124,6 +124,8 @@ TRIPS.build = { n: 'Build a planet', c: '#8fd6a6', play: 1, pic: 'img/build.webp
       $('#pnew').onclick = () => { addP(FRESH()); load() }; $('#mix').onclick = () => { if (PLAN.auto) Object.assign(PLAN, surprise()); else addP(surprise()); load() };
       $('#pdel').onclick = () => { const bin = $('#bin'); bin.innerHTML = `<p><b>Delete ${esc(callP(PLAN))}?</b> You can’t get it back.</p><button type="button" data-y>Yes, delete it</button><button type="button" data-n>Keep it</button>`; bin.querySelector('[data-n]').onclick = () => bin.innerHTML = ''; bin.querySelector('[data-y]').onclick = () => { dropP(); load() }; bin.scrollIntoView({ block: 'center' }); bin.querySelector('[data-n]').focus({ preventScroll: true }) };
     };
+    // on a phone the message shrinks to one line once it sticks to the top, so that it doesn't cover the buttons below it
+    const pan = $('#panel'), box = $('.verdict'), tuck = () => { const small = innerWidth <= 820 && box.isConnected && box.getBoundingClientRect().top - pan.getBoundingClientRect().top < 20; if (small === box.classList.contains('tuck')) return; const h = box.offsetHeight; box.classList.toggle('tuck', small); box.style.marginBottom = small ? `${h - box.offsetHeight + 12}px` : '' }; pan.onscroll = () => box.isConnected ? tuck() : pan.onscroll = null;
     TRIPS.build.reshelf = () => document.getElementById('shelf') && shelf();
     put();
   },
