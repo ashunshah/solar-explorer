@@ -2,7 +2,7 @@
 
 Kids learning tool for solar system
 
-An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, tells the story of three space missions, works out your age on other planets, and shows which planets and constellations are up tonight. It can be installed on a phone and used without internet.
+An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, tells the story of three space missions, works out your age, weight and jump on other planets, lets you build a planet and see if anything could live there, has a calm bedtime trip, and shows which planets and constellations are up tonight. It can be installed on a phone and used without internet.
 
 ## Run it
 
@@ -34,6 +34,8 @@ In the repository, open Settings, then Pages, choose "Deploy from a branch", and
 | `read.js`, `read-0.mp3` to `read-12.mp3`, `talk.mp3` | "Read to me": the short texts for children, when each sentence starts, and the recordings. To change one, edit `tools/read.txt` and run `tools/build_read.py` |
 | `missions.js` | Space missions: Apollo 11, Voyager 2 and Perseverance, told step by step in 3D |
 | `take.js` | Your age on other planets, the backup code for the passport, and the page about installing the site |
+| `lab.js` | Weight and jump, Build a planet (temperature and air rules are in `judge`), and Bedtime mode |
+| `read-bed.mp3` | The bedtime story with its music, made by `tools/build_read.py` from `tools/bed.txt` |
 | `sw.js`, `manifest.json`, `icons/` | The home screen app and offline use. `sw.js` is written by `tools/build_sw.py` |
 | `fonts/` | Sofia Sans and Sofia Sans Extra Condensed (SIL Open Font License, see `fonts/OFL.txt`) |
 | `fun.js` | The game "Name that world" and the space passport. Scores and stamps stay in the browser |

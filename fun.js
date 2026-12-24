@@ -7,7 +7,7 @@ const LEVELS = {
 };
 const nameAny = id => id === 'moon' ? 'Moon' : SKY[id]?.n || DEEP[id]?.n || EARTHS[id]?.n || TRIPS[id]?.n || nameOf(id), picAny = id => SKY[id] ? skyPic(id) : DEEP[id] ? dpic(id) : EARTHS[id] ? ePic(id) : TRIPS[id] ? tripPic(id) : pic(id), hueAny = id => (SKY[id] || DEEP[id] || EARTHS[id] || TRIPS[id])?.c || colour(id), roundPic = id => !!(SKY[id] || DEEP[id] || EARTHS[id] || TRIPS[id]);
 const mix = L => { L = [...L]; for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [L[i], L[j]] = [L[j], L[i]] } return L };
-const playTabs = on => `<div class="bar" role="group" aria-label="Play">${[['quiz', 'Name that world'], ['passport', 'Space passport'], ['age', 'Your age in space'], ['app', 'Take it with you']].map(([h, n]) => `<a class="chip" href="#${h}"${h === on ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</div>`;
+const playTabs = on => `<div class="bar" role="group" aria-label="Play">${[['quiz', 'Name that world'], ['passport', 'Space passport'], ['jump', 'Weight and jump'], ['build', 'Build a planet'], ['age', 'Your age in space'], ['bedtime', 'Bedtime mode'], ['app', 'Take it with you']].map(([h, n]) => `<a class="chip" href="#${h}"${h === on ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</div>`;
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l3.1 6.7 7.3.9-5.4 5 1.4 7.2L12 18l-6.4 3.6L7 14.4l-5.4-5 7.3-.9z"/></svg>';
 const ROUNDS = 10;

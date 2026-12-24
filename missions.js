@@ -28,7 +28,7 @@ const TRIPS = {
     ['Named by a student', 'Alexander Mather, a seventh-grade student from Virginia, won the contest to name it.']],
   src: [['NASA on the driving record', 'https://science.nasa.gov/blogs/perseverance-mars-rover/2026/10/12/nasas-perseverance-sets-off-world-record-for-total-distance-driven/'], ['Wikipedia on Mars 2020', WK + 'Mars_2020'], ['the rover', WK + 'Perseverance_(rover)'], ['Ingenuity', WK + 'Ingenuity_(helicopter)']] }
 };
-const TORDER = Object.keys(TRIPS), tripPic = id => `img/m-${id.slice(8)}.webp`, tripText = (id, i) => READ[id][3][i][0].replace(/Voyager Two/g, 'Voyager 2').replace(/Voyager One/g, 'Voyager 1');
+const TORDER = Object.keys(TRIPS), tripPic = id => TRIPS[id].pic || `img/m-${id.slice(8)}.webp`, tripText = (id, i) => READ[id][3][i][0].replace(/Voyager Two/g, 'Voyager 2').replace(/Voyager One/g, 'Voyager 1');
 
 PG.missions = () => {
   $('#page').innerHTML = `<div class="band"><h1>Space missions</h1><p class="lead">Ride along, step by step, while a voice tells the story.</p><ul class="lv rides">${TORDER.map(i => `<li><a href="#${i}" style="--c:${TRIPS[i].c}"><img src="${tripPic(i)}" alt="" width="400" height="400"><b>${TRIPS[i].n}</b><span>${TRIPS[i].line}</span></a></li>`).join('')}</ul></div>`;
