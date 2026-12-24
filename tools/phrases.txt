@@ -1,0 +1,8 @@
+find|Can you find this one?
+yes1|Yes! That's right!
+yes2|You found it!
+yes3|Well done!
+no1|Oh, not that one. That one is called
+try|Try again!
+done|Great job! You finished the game!
+perfect|Wow! You got every single one!

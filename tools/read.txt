@@ -1,0 +1,202 @@
+# page|what is read aloud. Short sentences for children. Names from names.txt are said the way they are listed there.
+sun|The Sun is a star, and it is the closest star to us. It is so big that one million Earths would fit inside. Its light takes about eight minutes to reach your eyes. Never look straight at it!
+mercury|Mercury is the smallest planet, and the closest one to the Sun. It is also the fastest. It races around the Sun in just 88 days. It is baking hot by day and freezing cold at night.
+venus|Venus is the hottest planet of all. Thick clouds trap the heat like a blanket. It is hot enough there to melt some metals. Venus spins backwards, so the Sun rises in the west.
+earth|Earth is our home. It is the only place we know where anything lives. Most of it is covered by water. That is why it looks blue from space.
+mars|Mars is called the red planet, because its dust is full of rust. It has the tallest volcano we know, much taller than any mountain on Earth. Robots are exploring it right now.
+jupiter|Jupiter is the biggest planet. All the other planets would fit inside it! It is made mostly of gas, so there is no ground to stand on. Its Great Red Spot is a storm that is wider than Earth.
+saturn|Saturn has bright, beautiful rings. They look solid, but they are made of countless pieces of ice and rock. Some pieces are as small as sand. Some are as big as a house.
+uranus|Uranus is a cold, pale blue planet. It is tipped over on its side, so it rolls around the Sun like a ball. It has thin, dark rings too. A summer there lasts about twenty one years!
+neptune|Neptune is the farthest planet from the Sun. It is dark, cold and very windy. Its winds are the fastest in the solar system. One year there lasts 165 of our years.
+ceres|Ceres is a dwarf planet. It lives in the asteroid belt, between Mars and Jupiter. It has bright white spots. They are made of salt!
+pluto|Pluto is a dwarf planet, far away in the cold. It has a giant pale heart made of ice. Pluto is smaller than our Moon. An eleven year old girl named Venetia Burney thought of its name.
+haumea|Haumea is a dwarf planet shaped like an egg. It spins so fast that it got stretched. One day there lasts only about four hours. It even has a ring.
+makemake|Makemake is a small, cold world far beyond Neptune. It is covered in frozen gas. It has one dark little moon. It is named after a god from Easter Island.
+eris|Eris is a dwarf planet, almost the same size as Pluto. It is so far away that it looks like a tiny dot. Finding Eris made people ask, what is a planet? That is how Pluto became a dwarf planet.
+moon|This is our Moon. It is the only other world where people have walked. There is no wind there, so their footprints are still in the dust. We always see the same side of it.
+phobos|Phobos is a small, lumpy moon of Mars. It zooms around Mars three times a day. It is getting slowly closer. One day, a very long time from now, it will crash or break apart.
+deimos|Deimos is the smaller moon of Mars. It is covered in soft dust. It hardly pulls on you at all. A good run and jump could send you off into space!
+io|Io has more volcanoes than any other world we know. Some shoot lava and gas high into space. It looks a bit like a pizza!
+europa|Europa is covered in smooth ice. Under the ice there is probably a huge, salty ocean. It may hold more water than all of Earth's seas. Could something live there? We want to find out.
+ganymede|Ganymede is the biggest moon in the solar system. It is even wider than the planet Mercury. It probably has an ocean hidden deep inside.
+callisto|Callisto is covered in craters. A crater is a dent made when a space rock crashes down. Callisto has more of them than almost any other world.
+amalthea|Amalthea is a small, red, lumpy moon. It races around Jupiter in half a day.
+thebe|Thebe is a little moon of Jupiter with a very big dent. Dust knocked off it helps to make one of Jupiter's faint rings.
+metis|Metis is the closest moon to Jupiter. It goes around in only seven hours.
+adrastea|Adrastea is a tiny moon at the edge of Jupiter's ring. A spacecraft found it as it flew past.
+himalia|Himalia travels far away from Jupiter. It was probably an asteroid that Jupiter caught.
+valetudo|Valetudo is a tiny moon that goes the other way from its neighbours. It is like driving on the wrong side of the road!
+mimas|Mimas is a small, icy moon with one giant crater. The crash that made it nearly broke the moon apart. It looks like a big eye staring at you.
+enceladus|Enceladus is a small, bright, icy moon. It has an ocean under its ice. Jets of water shoot out into space, like giant fountains.
+tethys|Tethys is a ball of ice. It has a canyon so long that it goes most of the way around.
+dione|Dione has bright white streaks. They are tall cliffs of shiny ice.
+rhea|Rhea is a big, dirty snowball. It is mostly ice, and it is covered in craters.
+titan|Titan is a moon with thick orange air. It has rain, rivers and lakes. But they are not water. They are a very cold liquid called methane.
+hyperion|Hyperion looks like a sponge, full of holes. It tumbles as it goes. Nobody can tell which way it will turn next.
+iapetus|Iapetus has two colours. One side is dark like coal, and the other is bright like snow. A long ridge around its middle makes it look like a walnut.
+phoebe|Phoebe is a dark moon that goes around Saturn backwards. It probably came from far away, and Saturn caught it.
+janus|Janus shares its path with another moon. Every four years they get close, and they swap places!
+epimetheus|Epimetheus and Janus take turns. Every four years they trade paths, and they never crash.
+pan|Pan is a tiny moon that lives inside Saturn's rings. Ring dust piled up around its middle. Now it looks like a ravioli!
+daphnis|Daphnis is a tiny moon in a gap in Saturn's rings. As it moves, it makes waves along the edge, like a boat.
+atlas|Atlas is a little moon shaped like a flying saucer. Bits from Saturn's rings piled up around its middle.
+prometheus|Prometheus is shaped like a potato. When it gets close to one of Saturn's rings, it pulls some of the dust away.
+pandora|Pandora is a small moon near one of Saturn's thin rings. Icy dust fills its craters, so it looks soft.
+telesto|Telesto follows the same path as the bigger moon Tethys. It always stays in front.
+calypso|Calypso follows the same path as the bigger moon Tethys. It always stays behind.
+helene|Helene shares its path with the bigger moon Dione. It stays in front, like the leader of a parade.
+miranda|Miranda looks like a puzzle put together wrong. It has one of the tallest cliffs we know. If you dropped a rock from the top, it would fall for about twelve minutes.
+ariel|Ariel is the brightest big moon of Uranus. Long valleys cross its icy ground.
+umbriel|Umbriel is a dark moon of Uranus. Near its middle there is one bright ring of ice.
+titania|Titania is the biggest moon of Uranus. When its inside froze, its skin cracked. The cracks became giant canyons.
+oberon|Oberon is an old, icy moon with many craters. It is the farthest of the five big moons of Uranus.
+puck|Puck is a small, dark, round moon. It is named after a cheeky fairy in a play by Shakespeare.
+triton|Triton is the biggest moon of Neptune, and it goes around the wrong way! Neptune probably caught it long ago. Dark plumes shoot up from its frozen ground.
+proteus|Proteus is a dark, lumpy moon of Neptune. It is almost big enough to be round, but not quite.
+nereid|Nereid has a very stretched path. Sometimes it is close to Neptune, and sometimes it is very far away.
+larissa|Larissa was seen once, and then lost. Eight years later, a spacecraft found it again.
+hippocamp|Hippocamp is a tiny moon of Neptune. It may be a chip that broke off a bigger moon.
+neso|Neso is one of the farthest moons from its planet. It needs about 27 years to go around Neptune once!
+charon|Charon is Pluto's biggest moon. It is half as wide as Pluto. They always show each other the same face, like two dancers holding hands. It has a red cap at the top.
+nix|Nix is a small, bright piece of ice. It tumbles in a wobbly way, so its days are all mixed up.
+hydra|This Hydra is a little moon of Pluto. It is covered in clean ice, and it spins fast.
+kerberos|Kerberos is a tiny moon with two lumps. It was probably two moons that bumped and stuck together.
+styx|Styx is the smallest moon of Pluto. It was found with the Hubble Space Telescope.
+dysnomia|Dysnomia is the moon of the dwarf planet Eris. Watching it go around told us how heavy Eris is.
+hiiaka|Hiʻiaka is the bigger moon of Haumea. It is named after a goddess of Hawaii.
+namaka|Namaka is the smaller moon of Haumea. Its big sister moon keeps tugging on it.
+earth-inside|Earth is built in layers, a bit like an onion. We live on the thin crust. Under it is hot rock, then melted metal. In the very middle is a solid ball of iron.
+earth-plates|The ground feels still, but it is moving! Earth's crust is broken into giant pieces called plates. They move about as fast as your fingernails grow. When they slip, the ground shakes. That is an earthquake.
+earth-air|Air is wrapped around Earth like a blanket. It lets us breathe and keeps us warm. The higher you go, the thinner it gets. If you go high enough, you are in space!
+earth-weather|The Sun warms some places more than others. That makes the air move, and moving air is wind. Clouds are made of tiny drops of water. When the drops get heavy, it rains.
+earth-water|Most of Earth is covered by the sea. But the sea is salty, so we can't drink it. Water goes up into the sky, makes clouds, and falls as rain. Then it goes around again.
+earth-seasons|Earth spins like a top. One spin makes a day and a night. Earth also leans to one side. When your half leans toward the Sun, it is summer.
+earth-shield|Earth is like a giant magnet. It pushes away tiny bits that fly out of the Sun. Some of them reach the sky near the poles and make it glow. Those lights are called an aurora.
+earth-story|Long ago, Earth was a ball of hot melted rock. Then it cooled, and rain filled the seas. Tiny living things came first. Much later came the dinosaurs, and at last, people.
+black-hole|A black hole is a place where a lot of stuff is squeezed very small. It pulls so hard that nothing can get out. Not even light! That is why it looks black.
+gaia-bh27|This black hole is quiet and dark. We can't see it. We found it because a small star is swinging around something invisible.
+cygnus-x1|This black hole has a big blue star next to it. It pulls gas off the star. The gas gets very hot and glows before it falls in.
+sagittarius-a|A giant black hole sits in the middle of our galaxy. Everything in the Milky Way goes around it, even the Sun. Don't worry. It is very, very far away.
+m87-star|This was the first black hole we ever saw in a picture. It looked like a fuzzy orange doughnut. It shoots a long jet of light and gas into space.
+ton-618|This is one of the biggest black holes we know. Hot gas swirls around it. The gas shines brighter than whole galaxies!
+supernova|When a very big star runs out of fuel, it falls in and then blows up. That is a supernova. For a while it can shine as bright as a whole galaxy. The gold in a ring was made when stars crashed or blew up.
+white-dwarf-supernova|A white dwarf is a small, dead star. This one takes gas from the star next door. When it has taken too much, boom! Nothing is left.
+betelgeuse|Betelgeuse is a huge red star. If it were in the place of the Sun, it would swallow Earth and Mars! One day it will explode. That could be a hundred thousand years from now.
+sn-1987a|In 1987, people saw a star explode in a galaxy next door. Now it has three glowing rings around it.
+crab-nebula|Almost a thousand years ago, people saw a bright new star, even in the daytime. It was a star blowing up. This cloud is what is left. The tiny star inside spins thirty times every second.
+veil-nebula|These glowing threads are all that is left of a star that exploded. The cloud is still growing.
+rcw-86|People in China wrote about a new star, more than eighteen hundred years ago. It was really a star exploding. This is the cloud it left behind.
+vela-pencil|This looks like a pencil or a witch's broom. It is a wave of gas from a star that exploded. It is still racing through space.
+nebula|A nebula is a giant cloud in space. It is made of gas and dust. In some of these clouds, new stars are born. Our Sun was born in a cloud too.
+orion-nebula|This cloud is a nursery for baby stars. You can find it yourself! Look for the three stars in Orion's belt. The nebula hangs just below.
+eagle-nebula|These tall towers are called the Pillars of Creation. They are made of gas and dust. New stars are growing inside them.
+carina-nebula|This is one of the biggest and brightest star clouds in our galaxy. A giant star inside it could explode one day.
+trifid-nebula|This cloud has three colours. The pink part glows. The blue part shines with light from stars. The dark part is dust that blocks the light.
+rosette-nebula|This cloud looks like a rose. The stars in the middle blew a hole in it with their strong winds.
+horsehead-nebula|Can you see the head of a horse? It is a cloud of dark dust. The bright gas behind it lets us see its shape.
+pleiades|These stars are called the Seven Sisters. On a clear winter night, look for a tiny group of stars. How many can you count? Most people can see six.
+ring-nebula|This glowing ring came from an old star. The star puffed its gas out into space. Our Sun will do that too, in about five billion years.
+helix-nebula|This one looks like a giant eye. It is gas from a star that is dying. The small star in the middle is still very hot.
+cats-eye-nebula|This cloud has many layers, one inside another. An old star puffed them out, one by one, like smoke rings.
+butterfly-nebula|This cloud has two wings, like a butterfly. The wings are hot gas, rushing away from a dying star.
+milky-way|This is our galaxy, the Milky Way. A galaxy is a huge family of stars. Ours has at least a hundred billion! The Sun is just one of them, and we live here too.
+andromeda|Andromeda is the nearest big galaxy. On a very dark night you can see it without a telescope. Its light left before there were any people like us. One day it may bump into the Milky Way.
+triangulum|Triangulum is a spiral galaxy, smaller than ours. It is one of our neighbours. It has a giant cloud where new stars are born.
+large-magellanic-cloud|This small galaxy goes around our own. From the southern half of the world, it looks like a bit of cloud that got lost.
+m83|This galaxy is a spiral, like a spinning wheel. The pink dots are clouds where new stars are shining.
+spanish-dancer|This galaxy has two curving arms, like a dancer twirling in a skirt.
+black-eye|This galaxy has a dark patch of dust around its bright middle. It looks like a black eye. Some of its gas spins one way, and some spins the other way!
+sombrero|This galaxy looks like a wide hat. The dark brim is a ring of dust.
+messier-87|This galaxy is a giant ball of very old stars. It grew huge by joining with other galaxies. A monster black hole sits in the middle.
+centaurus-a|This galaxy swallowed another galaxy! The dark band across it is dust from its meal. Two giant jets shoot out of the middle.
+antennae|Here, two galaxies are crashing together. The stars are so far apart that they almost never hit. In the end, the two will become one.
+cartwheel|A small galaxy flew right through the middle of this one. It made a ripple, like a stone dropped in a pond. Now it looks like a wheel.
+constellations|People have always looked for pictures in the stars. A star picture is called a constellation. There are 88 of them. Each one has its own name and story.
+c-and|Andromeda was a princess. She was chained to a rock, and a sea monster was coming. The hero Perseus saved her.
+c-ant|Antlia is an air pump. Scientists used one like it to suck the air out of a jar.
+c-aps|Apus is a bird of paradise, with long, beautiful feathers.
+c-aqr|Aquarius is the water carrier. He pours water from a big jar, right into the mouth of a fish.
+c-aql|Aquila is an eagle. In the old stories, it carried lightning for the god Zeus. Its bright star is called Altair.
+c-ara|Ara is an altar, a special table for the gods.
+c-ari|Aries is a ram with a coat of golden wool. A hero named Jason went on a long trip to find it.
+c-aur|Auriga drives a chariot, a kind of cart pulled by horses. He carries a mother goat and her babies on his arm.
+c-boo|Boötes is a herdsman who follows the Great Bear. Many people think he looks like a kite. His bright orange star is Arcturus.
+c-cae|Caelum is a chisel, a tool for carving. Its stars are very faint, so it is hard to find.
+c-cam|Camelopardalis is a giraffe! Long ago, people thought a giraffe looked like a camel with a leopard's spots.
+c-cnc|Cancer is a crab. It pinched the hero Hercules on the foot. In the middle is a group of stars called the Beehive.
+c-cvn|Canes Venatici means hunting dogs. The herdsman Boötes holds them on a lead.
+c-cma|Canis Major is the big dog. It has the brightest star in the whole night sky. That star is called Sirius, the Dog Star.
+c-cmi|Canis Minor is the little dog. It is made of just two stars. The bright one is called Procyon.
+c-cap|Capricornus is half goat and half fish. People have told stories about it for thousands of years.
+c-car|Carina is the bottom of a great ship. Its bright star, Canopus, helps spacecraft find their way.
+c-cas|Cassiopeia was a queen who boasted too much. Look for five bright stars that make a W. When she turns upside down, it is an M!
+c-cen|Centaurus is half man and half horse. The nearest stars to our Sun are found here.
+c-cep|Cepheus was a king. He is the husband of Cassiopeia. His stars look like a house with a pointy roof.
+c-cet|Cetus is a sea monster, or a whale. One of its stars, Mira, fades away and then comes back.
+c-cha|Chamaeleon is a small lizard that can change colour. In the sky, it sits right next to a fly.
+c-cir|Circinus is a tool for drawing circles. You may have used one at school.
+c-col|Columba is a dove. In an old story, Noah sent it out to look for dry land.
+c-com|This is the hair of Queen Berenice. She gave it to the gods so that her husband would come home safely.
+c-cra|Corona Australis is the southern crown. It is a small, neat curve of stars.
+c-crb|Corona Borealis is the northern crown. It belonged to Princess Ariadne. Look for a half circle of stars.
+c-crv|Corvus is a crow. He was sent to fetch water, but he stopped to eat figs and came back late!
+c-crt|Crater is a cup. It is the cup that the lazy crow was supposed to fill with water.
+c-cru|Crux is the Southern Cross. It is the smallest constellation of all. You can see it on the flags of Australia and New Zealand.
+c-cyg|Cygnus is a swan, flying along the Milky Way with its wings open. Its bright star, Deneb, is the tail.
+c-del|Delphinus is a little dolphin. It really looks like it is jumping out of the water!
+c-dor|Dorado is a colourful fish. Sailors saw it chasing flying fish.
+c-dra|Draco is a long dragon. It curls between the Great Bear and the Little Bear.
+c-equ|Equuleus is a little horse. We only see its head.
+c-eri|Eridanus is a long river of stars. It starts at Orion's foot and flows far to the south.
+c-for|Fornax is a furnace, a very hot oven. A telescope looked at one tiny dark spot here. It found thousands of galaxies!
+c-gem|Gemini means twins. The two brothers are called Castor and Pollux. They stand side by side.
+c-gru|Grus is a crane, a tall bird with a long neck.
+c-her|Hercules was the strongest hero in the old Greek stories. In the sky, he is upside down.
+c-hor|Horologium is a clock with a swinging pendulum.
+c-hya|Hydra is a water snake. It is the biggest constellation of all. It takes more than six hours to rise!
+c-hyi|Hydrus is a little water snake, far in the south. Don't mix it up with Hydra, the big one.
+c-ind|Indus is a hunter holding arrows.
+c-lac|Lacerta is a lizard. It is a small zigzag of stars, next to the swan.
+c-leo|Leo is a lion. His head looks like a question mark the wrong way around. The bright dot at the bottom is Regulus.
+c-lmi|Leo Minor is a little lion. It sits between the big lion and the Great Bear.
+c-lep|Lepus is a hare, a kind of big rabbit. It hides at Orion's feet, because the Great Dog is right behind it.
+c-lib|Libra is a pair of scales, for weighing things. It has a star with a very funny name. Zubeneschamali! Can you say it?
+c-lup|Lupus is a wolf. About a thousand years ago, a star exploded here. People could see it in the daytime.
+c-lyn|Lynx is a wild cat with very sharp eyes. You need sharp eyes too, because its stars are faint.
+c-lyr|Lyra is a small harp. Its music could charm wild animals. Its star Vega is one of the brightest in the sky.
+c-men|Mensa means table. It is named after Table Mountain, a real mountain with a flat top.
+c-mic|Microscopium is a microscope. We use one to see very tiny things.
+c-mon|Monoceros is a unicorn! It gallops between Orion's two dogs.
+c-mus|Musca is a fly. It is the only insect in the sky.
+c-nor|Norma is a tool that helps builders make straight corners.
+c-oct|Octans is a tool that sailors used to find their way. It sits at the south pole of the sky.
+c-oph|Ophiuchus is a healer. He is holding a giant snake!
+c-ori|Orion is a hunter. Look for three stars in a row. They are his belt. His shoulder is a red star, and his foot is a blue one.
+c-pav|Pavo is a peacock, a bird with a big, colourful tail. Its brightest star is called Peacock too.
+c-peg|Pegasus is a horse with wings. Look for a big square of four stars. That is his body.
+c-per|Perseus was a hero. He beat Medusa, who had snakes for hair. Every August, shooting stars seem to fly out from here.
+c-phe|The Phoenix is a magic bird. It burns up, and then it is born again from the ashes.
+c-pic|Pictor is a painter's easel. That is a stand for holding a picture.
+c-psc|Pisces means fishes. Two fish are tied together with a long string.
+c-psa|This is the southern fish. It drinks the water that Aquarius pours. Its bright star is called Fomalhaut.
+c-pup|Puppis is the back of a great ship. Heroes sailed on it in the old stories.
+c-pyx|Pyxis is a compass. Sailors use a compass to find north.
+c-ret|Reticulum is a tiny net of lines inside a telescope. It helps people measure where the stars are.
+c-sge|Sagitta is an arrow. It is very small, but it really looks like one.
+c-sgr|Sagittarius is an archer with a bow. His bright stars look like a teapot! The middle of our galaxy is behind them.
+c-sco|Scorpius is a scorpion with a curly tail. Its heart is a big red star called Antares.
+c-scl|Sculptor is an artist's workshop, where statues are made.
+c-sct|Scutum is a shield. It belonged to a real king of Poland.
+c-ser|Serpens is a snake. It is the only constellation in two pieces. The head is on one side, and the tail is on the other.
+c-sex|Sextans is a tool for measuring how high the stars are.
+c-tau|Taurus is a bull with long horns. His red eye is a star called Aldebaran. The Seven Sisters ride on his back.
+c-tel|Telescopium is a telescope. You need one to see much here!
+c-tri|Triangulum is a small, thin triangle. It is made of just three stars.
+c-tra|This is the southern triangle. Three bright stars make its corners.
+c-tuc|Tucana is a toucan, a bird with a giant beak. A small galaxy floats at its feet.
+c-uma|Ursa Major is the Great Bear. Seven of its stars make the Big Dipper, which looks like a big spoon. It helps you find the North Star.
+c-umi|Ursa Minor is the Little Bear. The end of its tail is the North Star. That star always shows you which way is north.
+c-vel|Vela is the sails of a great ship.
+c-vir|Virgo is a young woman holding some wheat. The wheat is a bright star called Spica.
+c-vol|Volans is a flying fish. It jumps out of the water to get away from a bigger fish.
+c-vul|Vulpecula is a little fox. It used to carry a goose in the old pictures.

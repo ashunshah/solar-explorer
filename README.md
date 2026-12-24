@@ -2,7 +2,7 @@
 
 Kids learning tool for solar system
 
-An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations.
+An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, and shows which planets and constellations are up tonight.
 
 ## Run it
 
@@ -29,6 +29,9 @@ In the repository, open Settings, then Pages, choose "Deploy from a branch", and
 | `sky.js`, `sky.json`, `sky/` | Constellations: facts and 3D scenes, star positions and distances, figure drawings |
 | `earth.js`, `plates.json` | The Earth tab: text, tools and 3D scenes, and the plate boundary map |
 | `voice.js`, `say.js`, `say.mp3` | Speaker buttons: how each name sounds, and all the recordings in one file. To change one, edit `tools/names.txt` and run `tools/build_say.py` |
+| `read.js`, `read-0.mp3` to `read-12.mp3`, `talk.mp3` | "Read to me": the short texts for children, when each sentence starts, and the recordings. To change one, edit `tools/read.txt` and run `tools/build_read.py` |
+| `fun.js` | The game "Name that world" and the space passport. Scores and stamps stay in the browser |
+| `tonight.js` | Tonight's sky for a chosen city: positions of the Sun, Moon and planets, the panel and the view |
 | `app.js` | Orbits, globes, routing and search |
 | `moons.json`, `stars.json` | Moon orbits and discoveries, background stars |
 | `tex/`, `sm/`, `img/`, `deep/` | Globe maps, small maps, thumbnails, deep-space photos |

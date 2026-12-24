@@ -94,6 +94,7 @@ vul: ['Vulpecula', 'The little fox', 'Anser', 'H', 'The fox used to carry a goos
 
 const SKY = {}, ZOD = ['ari', 'tau', 'gem', 'cnc', 'leo', 'vir', 'lib', 'sco', 'oph', 'sgr', 'cap', 'aqr', 'psc'], HUE = ['#ffd27a', '#9fc4ff', '#ffa98f', '#8fe0cf', '#d8b4ff', '#f3a6c8', '#bfe08a'];
 const CORDER = Object.keys(CON).sort((a, b) => CON[a][0].localeCompare(CON[b][0]));
+SKY.tonight = { n: 'Tonight’s sky', kind: 'Look up', c: '#a8d5ff' };
 SKY.constellations = { n: 'Constellations', kind: 'Patterns in the stars', c: '#ffd27a' };
 CORDER.forEach((k, i) => SKY['c-' + k] = { k, n: CON[k][0], kind: 'Constellation', alt: CON[k][1], c: HUE[i % HUE.length] });
 const skyPic = id => CLINE[SKY[id].k] || '', CLINE = {};      // small drawings of each pattern, made once the data has loaded
@@ -115,6 +116,7 @@ const onDay = (L, d, m) => { const x = m * 100 + d; let r = L[L.length - 1][2]; 
 const starName = s => s[5] || 'a fainter star', lys = v => v < 10 ? String(Math.round(v * 10) / 10) : v < 100 ? String(Math.round(v)) : nf(+sig(v, 2), 0);
 
 function skyPanel(id) {
+  if (id === 'tonight') return tonightPanel();
   const o = SKY[id]; if (!o.k) return `<div class="crumb"><a href="#deep">← Deep space</a><a href="#c-ori">Orion →</a></div>
 <header><p class="kind">Patterns in the stars</p><h1 class="long">Constellations</h1>${sayBig('Constellations')}<p>People have joined the dots for thousands of years. Astronomers now use 88 constellations, and together they cover the whole sky.</p></header>
 <section class="you"><h2>Where was the Sun on your birthday?</h2><div class="bday"><label>Day <select id="bd">${[...Array(31)].map((_, i) => `<option>${i + 1}</option>`).join('')}</select></label><label>Month <select id="bm">${MON_.map((m, i) => `<option value="${i + 1}">${m}</option>`).join('')}</select></label></div><p id="bo" aria-live="polite"></p></section>
@@ -137,7 +139,7 @@ ${deep.length ? `<section><h2>Look deeper here</h2><ul class="cl">${deep.map(i =
 <section class="note"><p><b>What you’re looking at.</b> Real star positions. In the side view, distances are squeezed so that everything fits. Distances to far stars are uncertain.${D.i ? ' Drawing: Johan Meuris for Stellarium, Free Art License.' : ''}</p><a class="btn" href="#constellations">All 88 constellations</a></section>`;
 }
 const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
-function wireSky() { const d = $('#bd'), m = $('#bm'); if (!d) return; const go = () => { const s = onDay(sunIn, +d.value, +m.value), z = onDay(signIn, +d.value, +m.value), same = s === z; const N = k => `<a href="#c-${k}">${CON[k][0]}</a>`; $('#bo').innerHTML = `The Sun was in front of <b>${N(s)}</b>.${same ? ' That matches the star sign for that day.' : ` The star sign for that day is ${N(z)}. Star signs were fixed about 2,000 years ago, and Earth’s slow wobble has shifted the sky since.`}${s === 'oph' ? ' Ophiuchus isn’t one of the twelve signs at all.' : ''}` }; d.onchange = m.onchange = go; go() }
+function wireSky() { if ($('#city')) wireTonight(); const d = $('#bd'), m = $('#bm'); if (!d) return; const go = () => { const s = onDay(sunIn, +d.value, +m.value), z = onDay(signIn, +d.value, +m.value), same = s === z; const N = k => `<a href="#c-${k}">${CON[k][0]}</a>`; $('#bo').innerHTML = `The Sun was in front of <b>${N(s)}</b>.${same ? ' That matches the star sign for that day.' : ` The star sign for that day is ${N(z)}. Star signs were fixed about 2,000 years ago, and Earth’s slow wobble has shifted the sky since.`}${s === 'oph' ? ' Ophiuchus isn’t one of the twelve signs at all.' : ''}` }; d.onchange = m.onchange = go; go() }
 
 // ---------- 3D ----------
 function skyScene(id, X) {
@@ -148,23 +150,31 @@ function skyScene(id, X) {
     const m = new THREE.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { k: { value: 1 }, o: { value: o } }, vertexShader: `attribute vec3 color;attribute float s;varying vec3 c;uniform float k;void main(){c=pow(color,vec3(1.6));gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=s*k;}`, fragmentShader: `varying vec3 c;uniform float o;void main(){float d=length(gl_PointCoord-.5)*2.;float f=smoothstep(.34,.2,d)*1.25+exp(-d*d*7.)*.55-.002;if(f<=0.||d>1.)discard;gl_FragColor=vec4(c,min(1.,f)*o);}` }); const p = new THREE.Points(g, m); p.frustumCulled = false; p.renderOrder = 3; p.onBeforeRender = () => m.uniforms.k.value = dpr(); return p };
   const lines = (P, col, o) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: o, depthTest: false, depthWrite: false })); l.frustumCulled = false; l.renderOrder = 2; return l };
   const W = { scene, deep: true, noSky: true, light: 0, labels: [], views: [], speed: 1, exp: 1, pick: () => null, end() { dead = true; cam.fov = 35; ctl.rotateSpeed = 1 } };
-  o.k ? one() : all(); return W;
+  o.k ? one() : id === 'tonight' ? tonightScene(W, X, dome()) : all(); return W;
 
-  // the whole sky, seen from inside
-  function all() {
-    const R = 100, at = (ra, de, r = R) => v3(Math.cos(de * RAD) * Math.cos(ra * RAD) * r, Math.sin(de * RAD) * r, Math.cos(de * RAD) * Math.sin(ra * RAD) * r), rnd = Math.random, g4 = () => rnd() + rnd() + rnd() + rnd() - 2;
-    scene.add(dots(stars.map(([ra, de, m, bv]) => { const b = 2.512 ** (-(m - 1.2) * .45); return { p: at(ra, de).toArray(), bv, k: Math.min(1, .28 + b * .8), s: Math.min(26, 3.4 + 9 * Math.sqrt(b)) } })));
+  // the whole sky, seen from inside: stars, Milky Way and lines in one group
+  function dome() {
+    const R = 100, group = new THREE.Group(), at = (ra, de, r = R) => v3(Math.cos(de * RAD) * Math.cos(ra * RAD) * r, Math.sin(de * RAD) * r, -Math.cos(de * RAD) * Math.sin(ra * RAD) * r), rnd = Math.random, g4 = () => rnd() + rnd() + rnd() + rnd() - 2; scene.add(group);
+    const pts = dots(stars.map(([ra, de, m, bv]) => { const b = 2.512 ** (-(m - 1.2) * .45); return { p: at(ra, de).toArray(), bv, k: Math.min(1, .28 + b * .8), s: Math.min(26, 3.4 + 9 * Math.sqrt(b)) } })); group.add(pts);
     // the Milky Way as a soft band
     const gp = at(192.86, 27.13, 1), gc = at(266.4, -28.94, 1), gy = gp.clone().cross(gc), n = phone ? 2600 : 4200, P = new Float32Array(n * 3), K = new Float32Array(n); for (let i = 0; i < n; i++) { let a, w; do { a = g4() * 2.6; w = .35 + .65 * Math.exp(-a * a * .8) } while (Math.abs(a) > Math.PI || rnd() > w); const b = g4() * (.09 + .1 * Math.exp(-a * a * 2)); const q = gc.clone().multiplyScalar(Math.cos(a)).addScaledVector(gy, Math.sin(a)).addScaledVector(gp, b).setLength(R); P.set([q.x, q.y, q.z], i * 3); K[i] = (.5 + rnd()) * (.5 + .8 * Math.exp(-a * a)) }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('k', new THREE.BufferAttribute(K, 1)); const mw = new THREE.Points(g, new THREE.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { h: { value: 1 } }, vertexShader: `attribute float k;varying float a;uniform float h;void main(){a=k;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=h;}`, fragmentShader: `varying float a;void main(){float d=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(.62,.6,.8,max(0.,exp(-d*d*4.)-.018)*a*.034);}` })); mw.frustumCulled = false; mw.onBeforeRender = () => mw.material.uniforms.h.value = Math.min(250, size.h * dpr() * 9 / cam.fov); scene.add(mw);
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('k', new THREE.BufferAttribute(K, 1)); const mw = new THREE.Points(g, new THREE.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { h: { value: 1 }, o: { value: 1 } }, vertexShader: `attribute float k;varying float a;uniform float h;void main(){a=k;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=h;}`, fragmentShader: `varying float a;uniform float o;void main(){float d=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(.62,.6,.8,max(0.,exp(-d*d*4.)-.018)*a*.034*o);}` })); mw.frustumCulled = false; mw.onBeforeRender = () => mw.material.uniforms.h.value = Math.min(250, size.h * dpr() * 9 / cam.fov); group.add(mw);
     const seg = k => { const o = D[k], q = []; for (const l of o.l) for (let i = 1; i < l.length; i++) for (const j of [i - 1, i]) q.push(...at(o.s[l[j]][0], o.s[l[j]][1], R * .999).toArray()); return q };
-    const base = lines(CORDER.flatMap(seg), 0x7f93c8, .5), zod = lines(ZOD.flatMap(seg), 0xffd27a, 0), hot = lines([], 0xffffff, .95); scene.add(base, zod, hot);
-    const ec = [], e = 23.44 * RAD; for (let i = 0; i < 360; i += 2) for (const t of [i, i + 1]) { const l = t * RAD, x = Math.cos(l), y = Math.sin(l) * Math.cos(e), z = Math.sin(l) * Math.sin(e); ec.push(x * R, z * R, y * R) } const ecl = lines(ec, 0xffd27a, 0); scene.add(ecl);
-    const mid = Object.fromEntries(CORDER.map(k => [k, at(...D[k].c)])), bySize = [...CORDER].sort((a, b) => D[a].rank - D[b].rank); let z = 0;
+    const base = lines(CORDER.flatMap(seg), 0x7f93c8, .5), hot = lines([], 0xffffff, .95); group.add(base, hot);
+    const mid = Object.fromEntries(CORDER.map(k => [k, at(...D[k].c)])), bySize = [...CORDER].sort((a, b) => D[a].rank - D[b].rank), flat = CORDER.flatMap(k => D[k].s.slice(0, D[k].n).map(s => [k, at(s[0], s[1], 1)])); let was = '', kept = '';
+    const light = (k, keep) => { if (keep) kept = k; k ||= kept; if (was === k) return; was = k; hot.geometry.dispose(); hot.geometry = new THREE.BufferGeometry(); hot.geometry.setAttribute('position', new THREE.Float32BufferAttribute(k ? seg(k) : [], 3)) };
+    // the pattern nearest to a direction given in the group's own axes
+    const nearest = m => { let b = .985, k = ''; for (const [c, v] of flat) { const d = v.dot(m); if (d > b) { b = d; k = c } } light(k); return k };
+    const inv = new THREE.Matrix4(), q = v3(0, 0, 0), live = Object.fromEntries(CORDER.map(k => [k, v3(0, 0, 0)])), now = k => live[k].copy(mid[k]).applyMatrix4(group.matrix);
+    return { group, base, seg, at, mid, bySize, nearest, light: k => light(k, true), fade: f => { pts.material.uniforms.o.value = f; mw.material.uniforms.o.value = f * f; base.material.opacity = .42 * f; hot.material.opacity = .95 * f },
+      labels: off => bySize.map(k => ({ id: 'c-' + k, n: CON[k][0], at: () => now(k), sm: 1, off: () => -18, hide: () => off() || now(k).y < 6 })), pick: m => { const k = nearest(q.copy(m).applyMatrix4(inv.copy(group.matrix).invert())); return k && { id: 'c-' + k, n: CON[k][0], at: now(k) } } };
+  }
+
+  function all() {
+    const R = 100, { group, base, seg, at, mid, bySize, nearest } = dome(), zod = lines(ZOD.flatMap(seg), 0xffd27a, 0); group.add(zod);
+    const ec = [], e = 23.44 * RAD; for (let i = 0; i < 360; i += 2) for (const t of [i, i + 1]) { const l = t * RAD, x = Math.cos(l), y = Math.sin(l) * Math.cos(e), z = Math.sin(l) * Math.sin(e); ec.push(x * R, z * R, -y * R) } const ecl = lines(ec, 0xffd27a, 0); group.add(ecl); let z = 0; const m = v3(0, 0, 0);
     W.labels = bySize.map(k => ({ id: 'c-' + k, n: CON[k][0], at: () => mid[k], sm: 1, off: () => -18, hide: () => z && !ZOD.includes(k) }));
-    const flat = CORDER.flatMap(k => D[k].s.slice(0, D[k].n).map(s => [k, at(s[0], s[1], 1)])), m = v3(0, 0, 0); let was = '';
-    const hi = k => { if (was === k) return; was = k; hot.geometry.dispose(); hot.geometry = new THREE.BufferGeometry(); hot.geometry.setAttribute('position', new THREE.Float32BufferAttribute(k ? seg(k) : [], 3)) };
-    W.pick = (x, y) => { m.set(x / size.w * 2 - 1, 1 - y / size.h * 2, .5).unproject(cam).sub(cam.position).normalize(); let b = .985, k = ''; for (const [c, v] of flat) { const d = v.dot(m); if (d > b) { b = d; k = c } } hi(k); return k ? { id: 'c-' + k, n: CON[k][0], at: mid[k] } : null };
+    W.pick = (x, y) => { m.set(x / size.w * 2 - 1, 1 - y / size.h * 2, .5).unproject(cam).sub(cam.position).normalize(); const k = nearest(m); return k ? { id: 'c-' + k, n: CON[k][0], at: mid[k] } : null };
     // the camera sits at the centre; its small distance from there stands for the zoom
     const face = (ra, de) => at(ra, de, 1).multiplyScalar(-1); W.min = 1; W.max = 3.3; W.auto = -.12;
     W.start = () => { ctl.target.set(0, 0, 0); cam.position.copy(face(95, 12)).setLength(phone ? 3 : 2.7) }; W.fit = () => cam.clearViewOffset();
