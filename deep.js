@@ -240,7 +240,7 @@ function deepPanel(id) {
   const d = DEEP[id], [a, b] = step(id, DORDER);
   const see = d.disc ? 'The 3D view is built from the photograph itself: its pixels are laid flat and given depth, so thickness is a guess.' : d.gas ? 'The 3D view is built from the photograph itself. Its gas and stars are moved nearer or further away, so the depth is a guess.' : d.see;
   return `<div class="crumb">${a ? `<a href="#${a}">← ${esc(DEEP[a].n)}</a>` : '<a href="#deep">← Deep space</a>'}${b ? `<a href="#${b}">${esc(DEEP[b].n)} →</a>` : '<a href="#deep">Deep space →</a>'}</div>
-<header><p class="kind">${esc(d.kind)}</p><h1${d.n.length > 7 ? ' class="long"' : ''}>${esc(d.n)}</h1><p>${esc(d.line)}</p></header>
+<header><p class="kind">${esc(d.kind)}</p><h1${d.n.length > 7 ? ' class="long"' : ''}>${esc(d.n)}</h1>${sayBig(d.n)}<p>${esc(d.line)}</p></header>
 <dl class="stats">${d.stats.map(([k, v, s]) => stat(esc(k), prose(v).replace(/light-years( long)?/, '<span class="nb">$&</span>'), s && prose(s))).join('')}</dl>
 ${d.tool ? `<section class="you"><h2>Squeeze it</h2><label for="sq">Crush <b id="sqn"></b> into a black hole</label><input id="sq" type="range" min="0" max="8" step="1"><p id="sqo" aria-live="polite"></p></section>` : ''}
 <ul class="facts">${d.facts.map(f => `<li><h3>${esc(f[0])}</h3><p>${linked(f)}</p></li>`).join('')}</ul>

@@ -1,0 +1,509 @@
+# name|IPA (broad English, stress before the syllable). Moons, stars: Wikipedia tables. Constellations: Sky & Telescope / IAU list. An optional third field replaces the sounded-out spelling.
+Sun|ˈsʌn|
+Mercury|ˈmɜːrkjəriː
+Venus|ˈviːnəs
+Earth|ˈɜːrθ
+Mars|ˈmɑːrz
+Jupiter|ˈdʒuːpɪtər
+Saturn|ˈsætərn
+Uranus|ˈjʊərənəs
+Neptune|ˈnɛptuːn
+Ceres|ˈsɪəriːz
+Pluto|ˈpluːtoʊ
+Haumea|haʊˈmeɪə
+Makemake|ˈmɑːkeɪ ˈmɑːkeɪ
+Eris|ˈɛrɪs
+Halley’s Comet|ˈhæliːz ˈkɒmɪt
+Moon|ˈmuːn|
+Phobos|ˈfoʊbɒs
+Deimos|ˈdaɪmɒs
+Io|ˈaɪoʊ
+Europa|jʊˈroʊpə
+Ganymede|ˈɡænɪmiːd
+Callisto|kəˈlɪstoʊ
+Amalthea|ˌæməlˈθiːə
+Thebe|ˈθiːbiː
+Adrastea|ˌædrəˈstiːə
+Metis|ˈmiːtɪs
+Himalia|hɪˈmeɪliːə
+Elara|ˈɛlərə
+Pasiphae|pəˈsɪfeɪiː
+Sinope|səˈnoʊpiː
+Lysithea|laɪˈsɪθiːə
+Carme|ˈkɑːrmiː
+Ananke|əˈnæŋkiː
+Leda|ˈliːdə
+Callirrhoe|kəˈlɪroʊiː
+Themisto|θəˈmɪstoʊ
+Megaclite|ˌmɛɡəˈklaɪtiː
+Taygete|teɪˈɪdʒətiː
+Chaldene|kælˈdiːniː
+Harpalyke|hɑːrˈpæləkiː
+Kalyke|ˈkæləkiː
+Iocaste|ˌaɪəˈkæstiː
+Erinome|ɛˈrɪnəmiː
+Isonoe|aɪˈsɒnoʊiː
+Praxidike|prækˈsɪdəkiː
+Autonoe|ɔːˈtɒnoʊiː
+Thyone|θaɪˈoʊniː
+Hermippe|hɜːrˈmɪpiː
+Aitne|ˈeɪtniː
+Eurydome|jʊˈrɪdəmiː
+Euanthe|juːˈænθiː
+Euporie|ˈjuːpəriː
+Orthosie|ɔːrˈθoʊziː
+Sponde|ˈspɒndiː
+Kale|ˈkeɪliː
+Pasithee|ˈpæsəθiː
+Hegemone|həˈdʒɛməniː
+Mneme|ˈniːmiː
+Aoede|eɪˈiːdiː
+Thelxinoe|θɛlkˈsɪnoʊiː
+Arche|ˈɑːrkiː
+Kallichore|kəˈlɪkəriː
+Helike|ˈhɛləkiː
+Carpo|ˈkɑːrpoʊ
+Eukelade|juːˈkɛlədiː
+Cyllene|səˈliːniː
+Kore|ˈkɔːriː
+Herse|ˈhɜːrsiː
+Dia|ˈdaɪə
+Eirene|aɪˈriːniː
+Philophrosyne|ˌfɪləˈfrɒzəniː
+Eupheme|juːˈfiːmiː
+Valetudo|ˌvæləˈtuːdoʊ
+Pandia|pænˈdaɪə
+Ersa|ˈɜːrsə
+Mimas|ˈmaɪməs
+Enceladus|ɛnˈsɛlədəs
+Tethys|ˈtiːθɪs
+Dione|daɪˈoʊniː
+Rhea|ˈriːə
+Titan|ˈtaɪtən
+Hyperion|haɪˈpɪəriːən
+Iapetus|aɪˈæpətəs
+Phoebe|ˈfiːbiː
+Helene|ˈhɛləniː
+Telesto|təˈlɛstoʊ
+Calypso|kəˈlɪpsoʊ
+Methone|məˈθoʊniː
+Polydeuces|ˌpɒliːˈduːsiːz
+Janus|ˈdʒeɪnəs
+Epimetheus|ˌɛpəˈmiːθiːəs
+Atlas|ˈætləs
+Prometheus|prəˈmiːθiːəs
+Pandora|pænˈdɔːrə
+Pan|ˈpæn
+Pallene|pəˈliːniː
+Daphnis|ˈdæfnɪs
+Anthe|ˈænθiː
+Aegaeon|iːˈdʒiːɒn
+Ymir|ˈiːmɪər
+Paaliaq|ˈpɑːliːɒk
+Tarvos|ˈtɑːrvəs
+Ijiraq|ˈiːɪrɒk
+Suttungr|ˈsʊtʊŋɡər
+Kiviuq|ˈkɪviːək
+Mundilfari|ˌmʊndəlˈværiː
+Albiorix|ˌælbiːˈɒrɪks
+Skathi|ˈskɑːðiː
+Erriapus|ˌɛriːˈæpəs
+Siarnaq|ˈsiːɑːrnək
+Thrymr|ˈθrɪmər
+Narvi|ˈnɑːrviː
+Aegir|ˈaɪɪər
+Bebhionn|ˈbeɪvɪn
+Bergelmir|bɛərˈjɛlmɪər
+Bestla|ˈbɛstlə
+Farbauti|fɑːrˈbaʊtiː
+Fenrir|ˈfɛnrɪər
+Fornjot|ˈfɔːrnjɒt
+Hati|ˈhɑːtiː
+Hyrrokkin|hɪˈrɒkɪn
+Kari|ˈkɑːriː
+Loge|ˈlɔɪeɪ
+Skoll|ˈskɒl
+Surtur|ˈsɜːrtər
+Jarnsaxa|jɑːrnˈsæksə
+Greip|ˈɡreɪp
+Tarqeq|ˈtɑːrkeɪk
+Gridr|ˈɡriːðər
+Angrboda|ˈɑːŋɡərˌboʊðə
+Skrymir|ˈskrɪmɪər
+Gerd|ˈjɛərð
+Eggther|ˈɛɡθɛər
+Beli|ˈbeɪliː
+Gunnlod|ˈɡʊnlɒð
+Thiazzi|θiːˈætsiː
+Alvaldi|ɔːlˈvɔːldiː
+Geirrod|ˈjeɪrɒd
+Ariel|ˈɛəriːəl
+Umbriel|ˈʌmbriːəl
+Titania|tɪˈtɑːniːə
+Oberon|ˈoʊbərɒn
+Miranda|məˈrændə
+Puck|ˈpʌk
+Cordelia|kɔːrˈdiːliːə
+Ophelia|oʊˈfiːliːə
+Bianca|biːˈɑːŋkə
+Cressida|ˈkrɛsɪdə
+Desdemona|ˌdɛzdəˈmoʊnə
+Juliet|ˈdʒuːliːət
+Portia|ˈpɔːrʃə
+Rosalind|ˈrɒzəlɪnd
+Belinda|bəˈlɪndə
+Perdita|ˈpɜːrdɪtə
+Mab|ˈmæb
+Cupid|ˈkjuːpɪd
+Caliban|ˈkælɪbæn
+Sycorax|ˈsɪkəræks
+Prospero|ˈprɒspəroʊ
+Setebos|ˈsɛtəbʌs
+Stephano|ˈstɛfənoʊ
+Trinculo|ˈtrɪŋkjəloʊ
+Francisco|frænˈsɪskoʊ
+Margaret|ˈmɑːrɡrət
+Ferdinand|ˈfɜːrdɪnænd
+Triton|ˈtraɪtən
+Naiad|ˈnaɪæd
+Thalassa|θəˈlæsə
+Despina|dəˈspaɪnə
+Galatea|ˌɡæləˈtiːə
+Larissa|ləˈrɪsə
+Proteus|ˈproʊtiːəs
+Hippocamp|ˈhɪpəkæmp
+Nereid|ˈnɪəriːɪd
+Halimede|ˌhæləˈmiːdiː
+Psamathe|ˈsæməθiː
+Sao|ˈseɪoʊ
+Laomedeia|ˌleɪəməˈdiːə
+Neso|ˈniːsoʊ
+Charon|ˈʃærən
+Styx|ˈstɪks
+Nix|ˈnɪks
+Kerberos|ˈkɜːrbərəs
+Hydra|ˈhaɪdrə
+Hiʻiaka|ˌhiːiːˈɑːkə
+Namaka|nɑːˈmɑːkə
+Dysnomia|dɪsˈnoʊmiːə
+Black hole|ˈblæk ˈhoʊl|
+Gaia BH27|ˈɡaɪə ˈbiː ˈeɪtʃ ˌtwɛntiː ˈsɛvən|GYE-uh B-H 27
+Cygnus X-1|ˈsɪɡnəs ˈɛks ˈwʌn|SIG-nus X 1
+Sagittarius A*|ˌsædʒɪˈtɛəriːəs ˈeɪ ˈstɑːr|saj-ih-TAIR-ee-us A star
+M87*|ˈɛm ˈeɪtiː ˈsɛvən ˈstɑːr|M 87 star
+TON 618|ˈtʌn ˈsɪks ˈeɪtiːn|ton 6 18
+Supernova|ˌsuːpərˈnoʊvə
+Type Ia|ˈtaɪp ˈwʌn ˈeɪ|type one A
+Betelgeuse|ˈbiːtəldʒuːz
+SN 1987A|ˈɛs ˈɛn ˈnaɪntiːn ˌeɪtiː ˈsɛvən ˈeɪ|S-N 19 87 A
+Crab Nebula|ˈkræb ˈnɛbjələ
+Veil Nebula|ˈveɪl ˈnɛbjələ
+RCW 86|ˈɑːr ˈsiː ˈdʌbəljuː ˌeɪtiː ˈsɪks|R-C-W 86
+Pencil Nebula|ˈpɛnsəl ˈnɛbjələ
+Nebula|ˈnɛbjələ
+Orion Nebula|əˈraɪən ˈnɛbjələ
+Eagle Nebula|ˈiːɡəl ˈnɛbjələ
+Carina Nebula|kəˈraɪnə ˈnɛbjələ
+Trifid Nebula|ˈtraɪfɪd ˈnɛbjələ
+Rosette Nebula|roʊˈzɛt ˈnɛbjələ
+Horsehead Nebula|ˈhɔːrshɛd ˈnɛbjələ
+Pleiades|ˈpliːədiːz
+Ring Nebula|ˈrɪŋ ˈnɛbjələ
+Helix Nebula|ˈhiːlɪks ˈnɛbjələ
+Cat’s Eye|ˈkæts ˈaɪ|
+Butterfly Nebula|ˈbʌtərflaɪ ˈnɛbjələ
+Milky Way|ˈmɪlkiː ˈweɪ
+Andromeda|ænˈdrɒmɪdə
+Triangulum|traɪˈæŋɡjələm
+Large Magellanic Cloud|ˈlɑːrdʒ ˌmædʒəˈlænɪk ˈklaʊd
+M83|ˈɛm ˌeɪtiː ˈθriː|M 83
+NGC 1566|ˈɛn ˈdʒiː ˈsiː ˈfɪftiːn ˌsɪkstiː ˈsɪks|N-G-C 15 66
+Black Eye|ˈblæk ˈaɪ|
+Sombrero|sɒmˈbrɛəroʊ
+Messier 87|ˈmɛsiːeɪ ˌeɪtiː ˈsɛvən|MES-ee-ay 87
+Centaurus A|sɛnˈtɔːrəs ˈeɪ|sen-TOR-us A
+Antennae|ænˈtɛniː
+Cartwheel|ˈkɑːrtwiːl|
+Constellations|ˌkɒnstəˈleɪʃənz
+Antlia|ˈæntliːə
+Apus|ˈeɪpəs
+Aquarius|əˈkwɛəriːəs
+Aquila|ˈækwɪlə
+Ara|ˈɛərə
+Aries|ˈɛəriːz
+Auriga|ɔːˈraɪɡə
+Boötes|boʊˈoʊtiːz
+Caelum|ˈsiːləm
+Camelopardalis|kəˌmɛloʊˈpɑːrdəlɪs
+Cancer|ˈkænsər
+Canes Venatici|ˈkeɪniːz vəˈnætɪsaɪ
+Canis Major|ˈkeɪnɪs ˈmeɪdʒər
+Canis Minor|ˈkeɪnɪs ˈmaɪnər
+Capricornus|ˌkæprɪˈkɔːrnəs
+Carina|kəˈraɪnə
+Cassiopeia|ˌkæsiːəˈpiːə
+Centaurus|sɛnˈtɔːrəs
+Cepheus|ˈsiːfiːəs
+Cetus|ˈsiːtəs
+Chamaeleon|kəˈmiːliːən
+Circinus|ˈsɜːrsɪnəs
+Columba|kəˈlʌmbə
+Coma Berenices|ˈkoʊmə ˌbɛrəˈnaɪsiːz
+Corona Australis|kəˈroʊnə ɔːˈstreɪlɪs
+Corona Borealis|kəˈroʊnə ˌbɔːriːˈælɪs
+Corvus|ˈkɔːrvəs
+Crater|ˈkreɪtər
+Crux|ˈkrʌks
+Cygnus|ˈsɪɡnəs
+Delphinus|dɛlˈfaɪnəs
+Dorado|dəˈrɑːdoʊ
+Draco|ˈdreɪkoʊ
+Equuleus|ɛˈkwuːliːəs
+Eridanus|ɪˈrɪdənəs
+Fornax|ˈfɔːrnæks
+Gemini|ˈdʒɛmɪnaɪ
+Grus|ˈɡrʌs
+Hercules|ˈhɜːrkjəliːz
+Horologium|ˌhɔːrəˈloʊdʒiːəm
+Hydrus|ˈhaɪdrəs
+Indus|ˈɪndəs
+Lacerta|ləˈsɜːrtə
+Leo|ˈliːoʊ
+Leo Minor|ˈliːoʊ ˈmaɪnər
+Lepus|ˈliːpəs
+Libra|ˈliːbrə
+Lupus|ˈluːpəs
+Lynx|ˈlɪŋks
+Lyra|ˈlaɪrə
+Mensa|ˈmɛnsə
+Microscopium|ˌmaɪkrəˈskoʊpiːəm
+Monoceros|məˈnɒsərəs
+Musca|ˈmʌskə
+Norma|ˈnɔːrmə
+Octans|ˈɒktænz
+Ophiuchus|ˌɒfiːˈjuːkəs
+Orion|əˈraɪən
+Pavo|ˈpeɪvoʊ
+Pegasus|ˈpɛɡəsəs
+Perseus|ˈpɜːrsiːəs
+Phoenix|ˈfiːnɪks
+Pictor|ˈpɪktər
+Pisces|ˈpaɪsiːz
+Piscis Austrinus|ˈpaɪsɪs ɔːˈstraɪnəs
+Puppis|ˈpʌpɪs
+Pyxis|ˈpɪksɪs
+Reticulum|rɪˈtɪkjələm
+Sagitta|səˈdʒɪtə
+Sagittarius|ˌsædʒɪˈtɛəriːəs
+Scorpius|ˈskɔːrpiːəs
+Sculptor|ˈskʌlptər
+Scutum|ˈskuːtəm
+Serpens|ˈsɜːrpənz
+Sextans|ˈsɛkstənz
+Taurus|ˈtɔːrəs
+Telescopium|ˌtɛlɪˈskoʊpiːəm
+Triangulum Australe|traɪˈæŋɡjələm ɔːˈstreɪliː
+Tucana|tuːˈkeɪnə
+Ursa Major|ˈɜːrsə ˈmeɪdʒər
+Ursa Minor|ˈɜːrsə ˈmaɪnər
+Vela|ˈviːlə
+Virgo|ˈvɜːrɡoʊ
+Volans|ˈvoʊlænz
+Vulpecula|vʌlˈpɛkjələ
+# stars
+Acamar|ˈækəmɑːr
+Achernar|ˈeɪkərnɑːr
+Acrab|ˈeɪkræb
+Acrux|ˈeɪkrʌks
+Acubens|ˈækjuːbɛnz
+Adhara|əˈdɛərə
+Ain|ˈeɪn
+Albireo|ælˈbɪriːoʊ
+Alchiba|ˈælkɪbə
+Alcor|ˈælkɔːr
+Alcyone|ælˈsaɪəniː
+Aldebaran|ælˈdɛbərən
+Alderamin|ælˈdɛrəmɪn
+Algedi|ælˈdʒiːdiː
+Algenib|ælˈdʒiːnɪb
+Algieba|ælˈdʒiːbə
+Algol|ˈælɡɒl
+Algorab|ˈælɡəræb
+Alhena|ælˈhiːnə
+Alioth|ˈæliːɒθ
+Alkaid|ælˈkeɪd
+Almaaz|ˈælmeɪəz
+Almach|ˈælmæk
+Alnair|ælˈnɛər
+Alnasl|ælˈnæzəl
+Alnilam|ˈælnɪlæm
+Alnitak|ˈælnɪtæk
+Alphard|ˈælfɑːrd
+Alphecca|ælˈfɛkə
+Alpheratz|ælˈfɪəræts
+Alpherg|ˈælfɜːrɡ
+Alrescha|ælˈriːʃə
+Alshain|ælˈʃeɪn
+Altair|ælˈteɪər
+Aludra|əˈluːdrə
+Ancha|ˈæŋkə
+Ankaa|ˈæŋkə
+Anser|ˈænsər
+Antares|ænˈtɛəriːz
+Arcturus|ɑːrkˈtʊərəs
+Arneb|ˈɑːrnɛb
+Ascella|əˈsɛlə
+Aspidiske|ˌæspɪˈdɪskiː
+Atik|ˈeɪtɪk
+Atria|ˈeɪtriːə
+Avior|ˈeɪviːər
+Azha|ˈeɪzə
+Bellatrix|bɛˈleɪtrɪks
+Canopus|kəˈnoʊpəs
+Capella|kəˈpɛlə
+Caph|ˈkæf
+Castor|ˈkæstər
+Cebalrai|ˌsɛbəlˈreɪiː
+Chara|ˈkɛərə
+Cor Caroli|ˈkɔːr ˈkærəlaɪ
+Cursa|ˈkɜːrsə
+Dabih|ˈdeɪbiː
+Dalim|ˈdeɪlɪm
+Deneb|ˈdɛnɛb
+Deneb Algedi|ˈdɛnɛb ælˈdʒiːdiː
+Denebola|dəˈnɛbələ
+Diadem|ˈdaɪədɛm
+Diphda|ˈdɪfdə
+Dschubba|ˈdʒʌbə
+Dubhe|ˈdʌbiː
+Edasich|ˈɛdəsɪk
+Electra|ɪˈlɛktrə
+Elnath|ɛlˈnæθ
+Eltanin|ɛlˈteɪnɪn
+Enif|ˈiːnɪf
+Errai|ɛˈreɪiː
+Fomalhaut|ˈfoʊməlhɔːt
+Furud|ˈfjʊərəd
+Gacrux|ˈɡækrʌks
+Gienah|ˈdʒiːnə
+Gomeisa|ɡoʊˈmaɪzə
+Grumium|ˈɡruːmiːəm
+Hadar|ˈheɪdɑːr
+Haedus|ˈhiːdəs
+Hamal|ˈhæməl
+Homam|ˈhoʊmæm
+Izar|ˈaɪzɑːr
+Kaus Australis|ˈkɔːs ɔːˈstreɪlɪs
+Kaus Borealis|ˈkɔːs ˌbɔːriːˈælɪs
+Kaus Media|ˈkɔːs ˈmiːdiːə
+Kitalpha|kɪˈtælfə
+Kochab|ˈkoʊkæb
+Kornephoros|kɔːrˈnɛfərəs
+Kraz|ˈkræz
+Lesath|ˈliːsæθ
+Maia|ˈmaɪə
+Marfik|ˈmɑːrfɪk
+Markab|ˈmɑːrkæb
+Markeb|ˈmɑːrkɛb
+Matar|ˈmeɪtɑːr
+Mebsuta|mɛbˈsuːtə
+Megrez|ˈmiːɡrɛz
+Meissa|ˈmaɪsə
+Mekbuda|mɛkˈbjuːdə
+Menkalinan|mɛŋˈkælɪnæn
+Menkar|ˈmɛŋkɑːr
+Menkent|ˈmɛŋkɛnt
+Merak|ˈmɪəræk
+Meridiana|məˌrɪdiːˈænə
+Merope|ˈmɛrəpiː
+Mesarthim|mɛˈsɑːrθɪm
+Miaplacidus|ˌmaɪəˈplæsɪdəs
+Mimosa|mɪˈmoʊsə
+Mintaka|ˈmɪntəkə
+Mira|ˈmaɪrə
+Mirach|ˈmaɪræk
+Miram|ˈmaɪræm
+Mirfak|ˈmɜːrfæk
+Mirzam|ˈmɜːrzəm
+Mizar|ˈmaɪzɑːr
+Muphrid|ˈmjuːfrɪd
+Muscida|ˈmjuːsɪdə
+Naos|ˈneɪɒs
+Nashira|ˈnæʃɪrə
+Nekkar|ˈnɛkɑːr
+Nihal|ˈnaɪæl
+Nunki|ˈnʌŋkiː
+Nusakan|ˈnuːsəkæn
+Peacock|ˈpiːkɒk|
+Phact|ˈfækt
+Phecda|ˈfɛkdə
+Pherkad|ˈfɜːrkæd
+Pleione|ˈplaɪəniː
+Polaris|pəˈlɛərɪs
+Polis|ˈpɒlɪs
+Pollux|ˈpɒləks
+Porrima|ˈpɒrɪmə
+Praecipua|prɪˈsɪpjuːə
+Procyon|ˈproʊsiːɒn
+Propus|ˈproʊpəs
+Rasalas|ˈræsəlæs
+Rasalgethi|ˌræsəlˈdʒiːθiː
+Rasalhague|ˈræsəlheɪɡ
+Rastaban|ˈræstəbæn
+Regulus|ˈrɛɡjələs
+Rigel|ˈraɪdʒəl
+Rigil Kentaurus|ˈraɪdʒəl kɛnˈtɔːrəs
+Rotanev|ˈroʊtənɛv
+Ruchbah|ˈrʌkbə
+Rukbat|ˈrʌkbæt
+Sabik|ˈseɪbɪk
+Sadachbia|səˈdækbiːə
+Sadalbari|ˌsædəlˈbɛəriː
+Sadalmelik|ˌsædəlˈmɛlɪk
+Sadalsuud|ˌsædəlˈsuːəd
+Sadr|ˈsædər
+Saiph|ˈseɪf
+Sargas|ˈsɑːrɡæs
+Scheat|ˈʃiːæt
+Schedar|ˈʃɛdɑːr
+Segin|ˈsɛɡɪn
+Seginus|sɪˈdʒaɪnəs
+Shaula|ˈʃɔːlə
+Sheliak|ˈʃiːliːæk
+Sheratan|ˈʃɛrətæn
+Sirius|ˈsɪriːəs
+Situla|ˈsɪtʃələ
+Skat|ˈskæt
+Spica|ˈspaɪkə
+Sualocin|suːˈɒloʊsɪn
+Subra|ˈsuːbrə
+Suhail|ˈsuːheɪl
+Sulafat|ˈsuːləfæt
+Syrma|ˈsɜːrmə
+Tabit|ˈteɪbɪt
+Talitha|ˈtælɪθə
+Tania Australis|ˈteɪniːə ɔːˈstreɪlɪs
+Tania Borealis|ˈteɪniːə ˌbɔːriːˈælɪs
+Tarazed|ˈtærəzɛd
+Tarf|ˈtɑːrf
+Taygeta|teɪˈɪdʒɪtə
+Tegmine|ˈtɛɡmɪniː
+Tejat|ˈtiːdʒət
+Thuban|ˈθuːbæn
+Tiaki|tiːˈɑːkiː
+Toliman|ˈtɒlɪmæn
+Tureis|ˈtʊəreɪs
+Unukalhai|ˌjuːnəkælˈheɪ
+Vega|ˈveɪɡə
+Vindemiatrix|vɪnˌdiːmiːˈeɪtrɪks
+Wasat|ˈweɪsət
+Wezen|ˈwiːzən
+Yed Posterior|ˈjɛd pɒˈstɪəriːər
+Yed Prior|ˈjɛd ˈpraɪər
+Yildun|jɪlˈdʌn
+Zaniah|ˈzeɪniːə
+Zaurak|ˈzɔːræk
+Zavijava|ˌzævɪˈdʒævə
+Zosma|ˈzɒzmə
+Zubenelgenubi|zuːˌbɛnɛldʒɪˈnuːbiː
+Zubeneschamali|zuːˌbɛnɛʃəˈmeɪliː

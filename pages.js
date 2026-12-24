@@ -47,7 +47,7 @@ function panel(id) {
     const w = WORLDS[id], ms = moonsOf(id), known = ms.filter(m => MOONS[m.id]).sort((a, b) => (radius(b.id) || 0) - (radius(a.id) || 0)), [a, b] = step(id, ORDER);
     const au = w.el ? w.el[0][0] : w.kep?.[0], lt = au && au * 499.005;
     return `<div class="crumb">${a ? `<a href="#${a}">← ${WORLDS[a].n}</a>` : '<span></span>'}${b ? `<a href="#${b}">${WORLDS[b].n} →</a>` : ''}</div>
-<header><p class="kind">${w.kind}</p><h1${w.n.length > 7 ? ' class="long"' : ''}>${w.n}</h1><p>${esc(w.line)}</p></header>
+<header><p class="kind">${w.kind}</p><h1${w.n.length > 7 ? ' class="long"' : ''}>${w.n}</h1>${sayBig(w.n)}<p>${esc(w.line)}</p></header>
 <dl class="stats">
 ${stat('Diameter', dist(w.R * 2), id === 'earth' ? '' : `${auto(w.R / 6371)} × Earth`)}
 ${stat('Moons', id === 'sun' ? null : ms.length || 'None')}
@@ -76,7 +76,7 @@ ${w.trips.length ? `<section><h2>Visitors</h2><ul class="trips">${w.trips.map(t 
   if (!x.f && r) f.push(['How big is that?', r < 3 ? 'You could walk around it in a day.' : r < 12 ? 'About as wide as a large city.' : r < 60 ? 'Roughly the size of a small country or large island.' : 'Large, but still not heavy enough to pull itself into a ball.']);
   if (m.why && id !== 'moon') f.push(['The name', m.why]);
   return `<div class="crumb"><a href="#${m.p}">← ${P.n}</a><span>${a ? `<a href="#${a}" aria-label="Next moon in: ${esc(MOON[a].n)}">Inner</a>` : ''}${b ? `<a href="#${b}" aria-label="Next moon out: ${esc(MOON[b].n)}">Outer</a>` : ''}</span></div>
-<header><p class="kind">Moon of ${P.n}</p><h1${m.n.length > 6 ? ' class="long"' : ''}>${esc(m.n)}</h1><p>${esc(x.line || `One of ${P.n}’s ${moonsOf(m.p).length} moons, ${m.g === 'inner' ? 'close in near the rings' : 'far out in the outer swarm'}.`)}</p></header>
+<header><p class="kind">Moon of ${P.n}</p><h1${m.n.length > 6 ? ' class="long"' : ''}>${esc(m.n)}</h1>${sayBig(m.n)}<p>${esc(x.line || `One of ${P.n}’s ${moonsOf(m.p).length} moons, ${m.g === 'inner' ? 'close in near the rings' : 'far out in the outer swarm'}.`)}</p></header>
 <dl class="stats">
 ${stat('Diameter', sizeTxt(id), r && r > 100 && id !== 'moon' ? `${auto(r / 1737.4)} × our Moon` : r ? '' : m.o && !x.size ? 'too small and faint to measure' : '')}
 ${stat(`Distance from ${P.n}`, a0 && dist(a0), a0 && `${auto(a0 / rp)} × ${P.n}’s radius`)}
