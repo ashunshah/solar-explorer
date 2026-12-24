@@ -12,13 +12,14 @@ import build_say
 from build_say import LEAD, start, voice
 
 RATE, GAP, PER_PACK = 24000, .32, 16
-EXTRA = {'brightest': 'bɹˈItəst', 'colour': 'kˈʌləɹ', 'colours': 'kˈʌləɹz', 'colourful': 'kˈʌləɹfəl', 'Hubble': 'hˈʌbəl', 'Burney': 'bˈɜɹni'}
+EXTRA = {'Neil': 'nˈil', 'Michael': 'mˈIkəl', 'Perseverance': 'pˌɜɹsəvˈɪɹəns', 'Ingenuity': 'ˌɪnʤənˈuəti', 'Voyager': 'vˈYəʤəɹ', 'brightest': 'bɹˈItəst', 'colour': 'kˈʌləɹ', 'colours': 'kˈʌləɹz', 'colourful': 'kˈʌləɹfəl', 'Hubble': 'hˈʌbəl', 'Burney': 'bˈɜɹni'}
 
 
 def table(path): return [l.split('|') for l in path.read_text().splitlines() if l and l[0] != '#']
 
 
-def sentences(text): return re.findall(r'[^.!?]+[.!?]*', text)
+# a text with ' / ' in it is a story: each part goes with one step on screen, so it is lit up as a whole
+def sentences(text): return text.split(' / ') if ' / ' in text else re.findall(r'[^.!?]+[.!?]*', text)
 
 
 def record(job):
@@ -48,12 +49,15 @@ def main():
     names = {r[0]: voice(r[1]) for r in table(src / 'names.txt')} | EXTRA
     find = re.compile(r"(?<![\w’'])(" + '|'.join(sorted(map(re.escape, names), key=len, reverse=True)) + r')(?!\w)')
 
-    def unknown(w): raise SystemExit(f'add a pronunciation for "{w.text}"')
+    missing = set()
+
+    def unknown(w): missing.add(w.text); return '', 1
     g2p = en.G2P(trf=False, british=False, fallback=unknown)
     say = lambda s: g2p(find.sub(lambda m: f'[{m[1]}](/{names[m[1]]}/)', s))[0]
     clip = lambda p: clips / (hashlib.sha1(p.encode()).hexdigest()[:16] + '.pcm')
     pages = {k: [(s.strip(), say(s.strip())) for s in sentences(t)] for k, t in table(src / 'read.txt')}
     talk = {k: say(t) for k, t in table(src / 'phrases.txt')}
+    if missing: raise SystemExit(f'add a pronunciation for {sorted(missing)}')
     todo = sorted({p for v in pages.values() for _, p in v} | set(talk.values()), key=len, reverse=True)
     todo = [(p, str(clip(p))) for p in todo if not clip(p).exists()]; print(len(todo), 'to record', flush=True)
     if todo:
@@ -65,13 +69,13 @@ def main():
     for i, (k, v) in enumerate(items):
         pcm, at = b'\0\0' * int(.1 * RATE), []
         for _, p in v: at.append(round(len(pcm) / 2 / RATE, 2)); pcm += clip(p).read_bytes() + gap
-        b = mp3(pcm); index[k] = [n, len(pack), len(pack) + len(b), [[s, t] for (s, _), t in zip(v, at)]]; pack += b
+        b = mp3(pcm); index[k] = [n, len(pack), len(pack) + len(b), [[s, t] for (s, _), t in zip(v, at)], round(len(pcm) / 2 / RATE, 2)]; pack += b
         if i % PER_PACK == PER_PACK - 1 or i == len(items) - 1: (site / f'read-{n}.mp3').write_bytes(pack); pack = b''; n += 1
     data, phrases = b'', {}
     for k, p in talk.items(): b = mp3(b'\0\0' * int(.05 * RATE) + clip(p).read_bytes() + b'\0\0' * int(.05 * RATE)); phrases[k] = [len(data), len(data) + len(b)]; data += b
     (site / 'talk.mp3').write_bytes(data)
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
-    (site / 'read.js').write_text('// Made by tools/build_read.py from tools/read.txt and tools/phrases.txt.\n// READ: page -> [number of its read-<n>.mp3, first byte, last byte, [[sentence, start in seconds], ...]]. TALK: phrase -> bytes in talk.mp3\nconst READ = ' + js(index) + ';\nconst TALK = ' + js(phrases) + ';\n')
+    (site / 'read.js').write_text('// Made by tools/build_read.py from tools/read.txt and tools/phrases.txt.\n// READ: page -> [number of its read-<n>.mp3, first byte, last byte, [[sentence, start in seconds], ...], length in seconds]. TALK: phrase -> bytes in talk.mp3\nconst READ = ' + js(index) + ';\nconst TALK = ' + js(phrases) + ';\n')
 
 
 if __name__ == '__main__': main()

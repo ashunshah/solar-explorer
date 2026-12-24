@@ -2,17 +2,19 @@
 
 Kids learning tool for solar system
 
-An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, and shows which planets and constellations are up tonight.
+An interactive 3D atlas of the solar system and deep space: the Sun, 8 planets, 5 dwarf planets and 465 moons, plus black holes that bend starlight, step-by-step supernovae, nebulae you can fly into, 3D galaxies and a star map of all 88 constellations. It says every name aloud, reads short texts to children, has a picture game and a stamp-collecting passport, tells the story of three space missions, works out your age on other planets, and shows which planets and constellations are up tonight. It can be installed on a phone and used without internet.
 
 ## Run it
 
-It is a static site with no build step. It has to be served over HTTP, because opening `index.html` straight from disk blocks the data files.
+It is a static site. It has to be served over HTTP, because opening `index.html` straight from disk blocks the data files.
 
 ```sh
 python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000. A browser with WebGL 2 is needed for the 3D views.
+
+**After changing any file, run `python3 tools/build_sw.py .`** It lists the files with their fingerprints in `sw.js`. Without it, people who visited before keep seeing the old files. The new version shows up the second time they open the site.
 
 ## Host it on GitHub Pages
 
@@ -30,13 +32,17 @@ In the repository, open Settings, then Pages, choose "Deploy from a branch", and
 | `earth.js`, `plates.json` | The Earth tab: text, tools and 3D scenes, and the plate boundary map |
 | `voice.js`, `say.js`, `say.mp3` | Speaker buttons: how each name sounds, and all the recordings in one file. To change one, edit `tools/names.txt` and run `tools/build_say.py` |
 | `read.js`, `read-0.mp3` to `read-12.mp3`, `talk.mp3` | "Read to me": the short texts for children, when each sentence starts, and the recordings. To change one, edit `tools/read.txt` and run `tools/build_read.py` |
+| `missions.js` | Space missions: Apollo 11, Voyager 2 and Perseverance, told step by step in 3D |
+| `take.js` | Your age on other planets, the backup code for the passport, and the page about installing the site |
+| `sw.js`, `manifest.json`, `icons/` | The home screen app and offline use. `sw.js` is written by `tools/build_sw.py` |
+| `fonts/` | Sofia Sans and Sofia Sans Extra Condensed (SIL Open Font License, see `fonts/OFL.txt`) |
 | `fun.js` | The game "Name that world" and the space passport. Scores and stamps stay in the browser |
 | `tonight.js` | Tonight's sky for a chosen city: positions of the Sun, Moon and planets, the panel and the view |
 | `app.js` | Orbits, globes, routing and search |
 | `moons.json`, `stars.json` | Moon orbits and discoveries, background stars |
 | `tex/`, `sm/`, `img/`, `deep/` | Globe maps, small maps, thumbnails, deep-space photos |
 | `vendor/` | three.js 0.186.1 (MIT) |
-| `tools/` | The one-off scripts that made the images and data. They use fixed paths and source files that are not included, so they need editing before they will run. |
+| `tools/` | `build_sw.py` is needed after every change. The rest are the one-off scripts that made the images and data. They use fixed paths and source files that are not included, so they need editing before they will run. |
 
 ## Credits and licences
 

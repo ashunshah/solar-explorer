@@ -16,9 +16,10 @@ const hush = () => { turn++; cut?.(false); sayer.pause(); said?.classList.remove
 const SILENCE = URL.createObjectURL(new Blob([new Uint8Array([82, 73, 70, 70, 100, 6, 0, 0, 87, 65, 86, 69, 102, 109, 116, 32, 16, 0, 0, 0, 1, 0, 1, 0, 64, 31, 0, 0, 64, 31, 0, 0, 1, 0, 8, 0, 100, 97, 116, 97, 64, 6, 0, 0, ...Array(1600).fill(128)])], { type: 'audio/wav' }));
 const wake = () => { sayer.src = SILENCE; sayer.play().catch(() => {}) };
 // plays one stretch of a file; true when it reached the end, false when something else took over
-const playPart = async (file, from, to, speed = 1) => {
+const playPart = async (file, from, to, speed = 1, start = 0) => {
   const me = turn, blob = packs[file]?.blob || await getPack(file); if (me !== turn) return false;
   URL.revokeObjectURL(url); sayer.src = url = URL.createObjectURL(blob.slice(from, to, 'audio/mpeg')); sayer.defaultPlaybackRate = sayer.playbackRate = speed;
+  if (start > .2) sayer.addEventListener('loadedmetadata', () => { if (me === turn) sayer.currentTime = start }, { once: true });
   const over = new Promise(done => { cut = done; sayer.onended = () => done(true); sayer.onpause = () => { if (sayer.paused && !sayer.ended) done(false) } });
   try { await sayer.play() } catch (e) { if (me !== turn) return false; throw e }
   return await over && me === turn;
@@ -36,6 +37,14 @@ document.addEventListener('click', async e => {
   } catch { if (me !== turn) return; b.classList.remove('on'); said = null; tell(packs['say.mp3'] ? 'Tap again to hear it' : 'The sound didn’t load. Try again.') }
 });
 addEventListener('hashchange', () => { hush(); said = null });
+
+// ---------- a story told along with a 3D scene: the voice sets the pace of the timeline T ----------
+const narrate = async T => {
+  hush(); said = null; const me = turn, mine = T.voice = {}, [n, from, to, , len] = READ[T.clip], file = `read-${n}.mp3`, start = T.t * len; if (!packs[file]?.blob) wake(); T.wait = true; T.live = false;
+  try { await getPack(file); if (T.voice !== mine || me !== turn) return; const p = playPart(file, from, to, 1, start); T.live = () => sayer.currentTime >= start - .3 ? sayer.currentTime / len : T.t; T.wait = false; if (await p && T.voice === mine) T.t = 1; if (T.voice === mine) T.run = false }
+  catch { }                                     // no sound: the story goes on by the clock
+  finally { if (T.voice === mine) { T.wait = T.live = false; if (me !== turn) T.run = false } }
+};
 
 // ---------- "Read to me": a short text for children, with each sentence lit up as it is spoken ----------
 let reading = null;

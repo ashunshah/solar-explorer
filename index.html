@@ -3,17 +3,23 @@
 <head>
 <meta charset="utf-8">
 <title>Solar system explorer</title>
-<meta name="claude:search" content="An interactive 3D atlas of the solar system and deep space. Fly between the Sun, planets and all 461 recognized moons on detailed globes, fall towards black holes that bend starlight, play a supernova or the birth of a star step by step, fly through nebulae such as Orion and the Pillars of Creation, and fly around 3D galaxies such as the Milky Way and Andromeda. Look around the night sky with all 88 constellations and see each one in 3D. An Earth tab opens up our own planet: crust and core, moving plates, air, weather, water, seasons and auroras. Tap a speaker button to hear how each name is said, or have a short text for children read aloud. Play Name that world, collect stamps in a space passport, and see which planets and constellations are up tonight from your city. Has facts, a moon catalogue, a size comparison and telescope photos. Black space with a bold colour panel for each object; like a planetarium.">
+<meta name="claude:search" content="An interactive 3D atlas of the solar system and deep space. Fly between the Sun, planets and all 461 recognized moons on detailed globes, fall towards black holes that bend starlight, play a supernova or the birth of a star step by step, fly through nebulae such as Orion and the Pillars of Creation, and fly around 3D galaxies such as the Milky Way and Andromeda. Look around the night sky with all 88 constellations and see each one in 3D. An Earth tab opens up our own planet: crust and core, moving plates, air, weather, water, seasons, auroras, Moon phases and eclipses. Ride along with Apollo 11, Voyager 2 and the Perseverance rover. Tap a speaker button to hear how each name is said, or have a short text for children read aloud. Play Name that world, collect stamps in a space passport, find your age on other planets, and see which planets and constellations are up tonight from your city. Has facts, a moon catalogue, a size comparison and telescope photos. Black space with a bold colour panel for each object; like a planetarium.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Space">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/sofia.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-xc.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/controls/OrbitControls.js":"./vendor/OrbitControls.js"}}</script>
 </head>
 <body>
 <header id="top">
   <a href="#orbits" class="brand">Solar system explorer</a>
-  <nav aria-label="Main"><a href="#orbits">Orbits</a><a href="#quiz">Play</a><a href="#tonight">Tonight</a><a href="#earth-inside">Earth</a><a href="#moons">Moons</a><a href="#compare">Compare</a><a href="#beyond">Beyond</a><a href="#deep">Deep space</a><a href="#constellations">Constellations</a></nav>
+  <nav aria-label="Main"><a href="#orbits">Orbits</a><a href="#quiz">Play</a><a href="#tonight">Tonight</a><a href="#earth-inside">Earth</a><a href="#moons">Moons</a><a href="#missions">Missions</a><a href="#compare">Compare</a><a href="#beyond">Beyond</a><a href="#deep">Deep space</a><a href="#constellations">Constellations</a></nav>
   <div class="tools">
     <div class="find"><input id="find" type="search" placeholder="Search" aria-label="Find a world, black hole, supernova, nebula, galaxy or constellation" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" role="listbox" hidden></ul></div>
     <button id="unit" type="button" aria-label="Switch between kilometres and miles">km</button>
@@ -45,8 +51,10 @@
 <script src="deep3d.js"></script>
 <script src="sky.js"></script>
 <script src="earth.js"></script>
+<script src="missions.js"></script>
 <script src="tonight.js"></script>
 <script src="fun.js"></script>
+<script src="take.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

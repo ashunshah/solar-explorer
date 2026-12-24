@@ -100,16 +100,17 @@ const TN = (() => {
     const run = n => { let a = null, b = null, was = see('sun', n, at).alt; for (let t = n + STEP; t <= n + 864e5; t += STEP) { const s = see('sun', t, at).alt; const x = t - STEP * (s + .83) / (s - was); if (was > -.83 && s <= -.83) a ??= x; if (was <= -.83 && s > -.83) b = x; was = s } return [a, b] };
     let [a, b] = run(noon); if (b && now > b) { noon += 864e5; [a, b] = run(noon) }
     const mid = noon + 432e5, lit = see('sun', mid, at).alt > -.83, dark = !lit && a == null; return { from: a ?? mid - (dark ? 8 : 3) * 36e5, to: b ?? mid + (dark ? 8 : 3) * 36e5, mid, lit, dark } };
+  // how much of the Moon is lit, and what that shape is called
+  const moonLook = t => { const f = t => { const m = unit(where('moon', day(t))), s = where('sun', day(t)); return (1 - m[0] * s[0] - m[1] * s[1] - m[2] * s[2]) / 2 }, k = f(t), up = f(t + 36e5) > k; return { lit: k, up, phase: k < .02 ? 'New Moon' : k > .98 ? 'Full Moon' : Math.abs(k - .5) < .06 ? (up ? 'First quarter' : 'Last quarter') : (up ? 'Waxing ' : 'Waning ') + (k < .5 ? 'crescent' : 'gibbous') } };
   const all = (at, now) => {
     const N = night(at, now), T = []; for (let t = N.from; t <= N.to; t += STEP) T.push(t); const sun = T.map(t => see('sun', t, at).alt), list = [];
     for (const id of [...Object.keys(EYE), ...Object.keys(GLASS)]) { const P = T.map(t => see(id, t, at)), ok = P.map((p, i) => p.alt > 6 && sun[i] < (EYE[id] ?? GLASS[id])), a = ok.indexOf(true), b = ok.lastIndexOf(true); if (b - a < 3 || a < 0) { list.push({ id, up: false, glass: id in GLASS }); continue }
       let best = a; for (let i = a; i <= b; i++) if (P[i].alt > P[best].alt) best = i; list.push({ id, up: true, glass: id in GLASS, from: T[a], to: T[b], t: T[best], p: P[best], first: a === 0 || sun[a - 1] >= (EYE[id] ?? GLASS[id]), last: b === T.length - 1 || sun[b + 1] >= (EYE[id] ?? GLASS[id]) }) }
-    const M = T.map(t => see('moon', t, at).alt), rise = M.findIndex((x, i) => i && x > 0 && M[i - 1] <= 0), set = M.findIndex((x, i) => i && x <= 0 && M[i - 1] > 0), tm = N.mid, m = unit(where('moon', day(tm))), s = where('sun', day(tm)), k = (1 - m[0] * s[0] - m[1] * s[1] - m[2] * s[2]) / 2, grow = unit(where('moon', day(tm + 36e5))), k2 = (1 - grow.reduce((q, x, i) => q + x * where('sun', day(tm + 36e5))[i], 0)) / 2;
-    const phase = k < .02 ? 'New Moon' : k > .98 ? 'Full Moon' : Math.abs(k - .5) < .06 ? (k2 > k ? 'First quarter' : 'Last quarter') : (k2 > k ? 'Waxing ' : 'Waning ') + (k < .5 ? 'crescent' : 'gibbous');
+    const M = T.map(t => see('moon', t, at).alt), rise = M.findIndex((x, i) => i && x > 0 && M[i - 1] <= 0), set = M.findIndex((x, i) => i && x <= 0 && M[i - 1] > 0), { lit: k, phase } = moonLook(N.mid);
     // two hours into the night, or now if it is already dark
     const eve = now > N.from + 36e5 && now < N.to - 36e5 ? now : Math.min(N.from + 72e5, N.mid);
     return { ...N, list, eve, moon: { lit: k, phase, rise: rise > 0 ? T[rise] : 0, set: set > 0 ? T[set] : 0, up: M.some(x => x > 6), best: T[M.indexOf(Math.max(...M))] } } };
-  return { all, see, local, star, spin, day, where, put, side, dir };
+  return { all, moonLook, see, local, star, spin, day, where, put, side, dir };
 })();
 
 // ---------- the chosen place ----------
