@@ -122,8 +122,8 @@ function scene3d() {
   }
 
   function ringMesh(cb) { const g = new THREE.RingGeometry(1.241, 2.2737, 180, 1), p = g.attributes.position, u = g.attributes.uv; for (let i = 0; i < p.count; i++) u.setXY(i, (Math.hypot(p.getX(i), p.getY(i)) - 1.241) / 1.0327, .5);
-    const m = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, depthWrite: false, uniforms: { map: { value: none }, sun: { value: new THREE.Vector3(1, 0, 0) }, on: { value: 0 }, flat_: { value: .902 } }, vertexShader: `varying vec2 vUv;varying vec3 vP;void main(){vUv=uv;vP=mat3(modelMatrix)*position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
-      fragmentShader: `uniform sampler2D map;uniform vec3 sun;uniform float on;varying vec2 vUv;varying vec3 vP;void main(){vec4 c=texture2D(map,vUv);float k=dot(vP,sun);vec3 q=vP-sun*k;float s=k<0.?smoothstep(.93,1.,length(q)):1.;gl_FragColor=vec4(c.rgb*(.06+.94*mix(1.,s,on)),c.a);
+    const m = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, depthWrite: false, uniforms: { map: { value: none }, sun: { value: new THREE.Vector3(1, 0, 0) }, on: { value: 0 }, flat_: { value: .902 }, dye: { value: new THREE.Color() }, dyed: { value: 0 } }, vertexShader: `varying vec2 vUv;varying vec3 vP;void main(){vUv=uv;vP=mat3(modelMatrix)*position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+      fragmentShader: `uniform sampler2D map;uniform vec3 sun,dye;uniform float on,dyed;varying vec2 vUv;varying vec3 vP;void main(){vec4 c=texture2D(map,vUv);c.rgb=mix(c.rgb,dye*(.35+1.3*dot(c.rgb,vec3(.33))),dyed);float k=dot(vP,sun);vec3 q=vP-sun*k;float s=k<0.?smoothstep(.93,1.,length(q)):1.;gl_FragColor=vec4(c.rgb*(.06+.94*mix(1.,s,on)),c.a);
       #include <colorspace_fragment>
       }` });
     tex('tex/saturn-ring.png').then(t => { m.uniforms.map.value = t; cb?.(t) }); const r = new THREE.Mesh(g, m); r.rotation.x = -Math.PI / 2; return r }
