@@ -34,7 +34,7 @@ In the repository, open Settings, then Pages, choose "Deploy from a branch", and
 | `read.js`, `read-0.mp3` to `read-12.mp3`, `talk.mp3` | "Read to me": the short texts for children, when each sentence starts, and the recordings. To change one, edit `tools/read.txt` and run `tools/build_read.py` |
 | `missions.js` | Space missions: Apollo 11, Voyager 2 and Perseverance, told step by step in 3D |
 | `take.js` | Your age on other planets, the backup code for the passport, and the page about installing the site |
-| `lab.js` | Weight and jump, Build a planet (temperature and air rules are in `judge`), and Bedtime mode |
+| `lab.js` | Weight and jump, Build a planet (up to 12 are kept in the browser; temperature and air rules are in `judge`), and Bedtime mode |
 | `read-bed.mp3` | The bedtime story with its music, made by `tools/build_read.py` from `tools/bed.txt` |
 | `sw.js`, `manifest.json`, `icons/` | The home screen app and offline use. `sw.js` is written by `tools/build_sw.py` |
 | `fonts/` | Sofia Sans and Sofia Sans Extra Condensed (SIL Open Font License, see `fonts/OFL.txt`) |
